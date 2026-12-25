@@ -1,0 +1,44 @@
+{
+  "deadline": 11,
+  "period": 22,
+  "workers": 2,
+  "offsets": [
+    0,
+    11
+  ],
+  "start": 500,
+  "count": 500,
+  "jobs": [
+    [
+      2,
+      "sample_00/d5_at_q5_5/Z/r10"
+    ],
+    [
+      1,
+      "sample_00/d5_at_q5_5/Z/r10"
+    ],
+    [
+      1,
+      "sample_00/d5_at_q5_5/X/r10"
+    ],
+    [
+      2,
+      "sample_00/d5_at_q5_5/X/r10"
+    ]
+  ],
+  "seed": 46117,
+  "methods": [
+    "self",
+    "fixed",
+    "one",
+    "phase"
+  ],
+  "hashes": {
+    "feedback_paired.py": "65de338c13a6104156836961fca1811ec37cccc20b6f88c1537c2745a8207b60",
+    "feedback_paired.cpp": "676d8af92229bb9f5e7855bfb3bd2e3306ab03804e58a781e39a0a89930559a4",
+    "feedback_release.py": "fb3fe5ffe39473a2811db423177603eac10b1cc3c4ad654774a42a29b73f34c1",
+    "feedback.cpp": "ab929563026d97a4d31cd38e6bcedb5436f762ae4f8553ade1bbb792afeae523",
+    "ticket.h": "7728110036531b68d5908db62cd3790dca6272a11252fb22e3df17f5300b6094",
+    "feedback_paired.dll": "d646548cb0aea1a8d50019b9309cac68d9d463b1b2bad1546a3ec61bb1b5d416"
+  }
+}

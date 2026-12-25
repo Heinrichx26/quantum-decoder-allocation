@@ -1,0 +1,9 @@
+{
+  "protocol.json": "cf0c99e607767e793e6536ff809bb059dd3c10c50e9792385f347e58d7ecd45a",
+  "outcomes.csv": "6bf685503ad2acbe715570ece9516972cfce527f72c66f01ff6833acb681905f",
+  "contrasts.csv": "9b7eb8121f637e9cb70e1b96aeeccc3ee9b94911bb7d4a45f5d99beeeaae1e2c",
+  "minimum_gain.csv": "6aef031738a1af6399d1320ce03f3e934f59cf873ee7650604547d6cc8b27ed3",
+  "feedback_communication.py": "06d8c091e62cdae2676fb925b4cf9fa1f892d9ea72a9fe98f17298bca364b524",
+  "hardware.csv": "7a9ff6558f3ec8d076dc819e1117a59548aabda98035c00da1ad32e41da04c79",
+  "feedback_stats.py": "ca81fb4d1bbdc2f0c6c09bb925df0d9dda704932832170d44835b9480d04d120"
+}

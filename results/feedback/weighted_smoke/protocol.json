@@ -1,0 +1,125 @@
+{
+  "jobs": [
+    [
+      3,
+      "d3_at_q6_3/X/r10"
+    ],
+    [
+      3,
+      "d7_at_q6_7/X/r10"
+    ],
+    [
+      3,
+      "d5_at_q8_7/X/r10"
+    ],
+    [
+      1,
+      "sample_00/d5_at_q5_5/X/r10"
+    ],
+    [
+      2,
+      "sample_00/d5_at_q5_5/Z/r10"
+    ],
+    [
+      1,
+      "sample_00/d5_at_q5_5/Z/r10"
+    ],
+    [
+      3,
+      "d3_at_q4_5/X/r10"
+    ],
+    [
+      3,
+      "d5_at_q6_5/X/r10"
+    ],
+    [
+      3,
+      "d5_at_q4_7/X/r10"
+    ],
+    [
+      3,
+      "d3_at_q10_7/X/r10"
+    ],
+    [
+      2,
+      "sample_00/d5_at_q5_5/X/r10"
+    ]
+  ],
+  "period": 11,
+  "budgets": [
+    11,
+    22,
+    63
+  ],
+  "methods": {
+    "72": {
+      "1": "prefix",
+      "2": "queue",
+      "20": "guard",
+      "21": "fixed",
+      "22": "conditional",
+      "24": "one",
+      "25": "plain",
+      "10": "native",
+      "11": "correlated",
+      "12": "progressive",
+      "33": "adaptive",
+      "36": "expanded",
+      "40": "reduced",
+      "50": "first",
+      "51": "single",
+      "52": "soft",
+      "53": "dense",
+      "54": "sparse",
+      "55": "raw",
+      "56": "managed",
+      "57": "weighted"
+    },
+    "105": {
+      "1": "prefix",
+      "2": "queue",
+      "10": "native",
+      "11": "correlated",
+      "12": "progressive",
+      "33": "adaptive",
+      "36": "expanded",
+      "40": "reduced",
+      "50": "first",
+      "51": "single",
+      "52": "soft",
+      "53": "dense",
+      "54": "sparse",
+      "55": "raw",
+      "56": "managed",
+      "57": "weighted"
+    }
+  },
+  "workers": {
+    "72": 2,
+    "105": {
+      "3": 2,
+      "5": 4,
+      "7": 8
+    }
+  },
+  "hashes": {
+    "feedback_weighted_run.py": "b6a7194b761e8ceecb0e5f660de8d97268067a912656ea7ff3a0b30760a949cc",
+    "feedback_weighted.dll": "64f99743e69aca27c20e5eb145cff9b7ec4bee142ad837f260e365b84d82078a",
+    "limits.json": "0038e4227c51130eec3067ffeb3d79423f95cf23c023a65c710fabe5b4fc6411",
+    "observations.npz": "8d3ea5611878450045a2687295a7b4663f3013e1a48f1966e91fff665c02987b",
+    "feedback_weighted.cpp": "6716d20854be0574e7aa641576e2032334965633cfad74bd8f513b4c190f24f3",
+    "feedback_weighted.h": "fe260772fe8853b509d76ca76fddb3e055919bd6ead96d02795766a54e74e99d",
+    "feedback_dual.h": "8edc317f2749b00f2aef604859f93de43871a957dcac329076945ed5115d8266",
+    "feedback_post.h": "6f87cfebdee946129d2c77584a6c0a281c4630aa569e370c1258da968b4017f3",
+    "feedback_refinement.h": "fa78ddcded1636414baf264812a24395ba95a8c600615c4f1824d9d5e3bcb922",
+    "feedback_reduce.h": "7228af2b2f1d2f8339ab483cf237fabcc182f530b4dcf15d7b27d32ef62ac1ec",
+    "feedback_run.py": "4631f559fb9a82cfdf7581464341de7eeea425e6ad07c320792cf3a45afa0d74",
+    "feedback_walk_run.py": "977ea2ed017e83c53ce81ddee4cb5c6a990a116cc614b94ed6376da6c88f7242",
+    "feedback_walk.h": "14c21f95d71d860976d12c4fa9de047ef34f059c679d04ca54c6240dfda4e804",
+    "feedback_policy.py": "1b44ec26921989cd6fe04c729316a68a385f130428a1cb5533677bb86df40bfc",
+    "external.cpp": "a272f1c8587203ecc8696762ab890d1c9b5bd20220fe04bb9cc8f3d7b45ef442",
+    "windows.cpp": "c463611f5eec24306cd423127959609ebf3d0bc07de59a3bf5a538c7899363cd",
+    "path_table.h": "c12dd2a5622b215c1f0440fce503dc705d9ddb43abc58fceb648cc64922e660b",
+    "build.py": "9389b92d97dcad92d77277e10564e8ed0e3ac5fd6cd62aec0e36a9a090be6759"
+  }
+}

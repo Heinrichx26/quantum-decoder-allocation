@@ -1,0 +1,55 @@
+{
+  "groups": [
+    [
+      1,
+      "sample_00/d5_at_q5_5/Z/r10"
+    ],
+    [
+      2,
+      "sample_00/d5_at_q5_5/X/r10"
+    ],
+    [
+      2,
+      "sample_00/d5_at_q5_5/Z/r10"
+    ],
+    [
+      1,
+      "sample_00/d5_at_q5_5/X/r10"
+    ]
+  ],
+  "methods": {
+    "20": "shared_guard",
+    "21": "shared_fixed",
+    "22": "shared_blind",
+    "24": "cyclic_guard",
+    "25": "cyclic_fixed"
+  },
+  "workers": 2,
+  "period": 11,
+  "budgets": [
+    11,
+    22,
+    63
+  ],
+  "ranges": [
+    [
+      64,
+      2064
+    ],
+    [
+      5000,
+      6000
+    ]
+  ],
+  "hashes": {
+    "feedback_assignment.py": "859ae55799bc52a05a1fe71c45f44f5eebc8e77281973e6d2927b2839232f0b5",
+    "feedback.cpp": "ab929563026d97a4d31cd38e6bcedb5436f762ae4f8553ade1bbb792afeae523",
+    "feedback_dispatch.py": "7798b0453e53d641105f48d1060d287d8d0078dd5b6270341f8e2040e945b94f",
+    "feedback_run.py": "4631f559fb9a82cfdf7581464341de7eeea425e6ad07c320792cf3a45afa0d74",
+    "feedback_policy.py": "1b44ec26921989cd6fe04c729316a68a385f130428a1cb5533677bb86df40bfc",
+    "build.py": "b5479d343280949634db9b27d15c27585045e98f9049705efd531c72d63d9e34",
+    "assignment.dll": "c93427220f2f7d8963a05e479075b1d43a1e29cba7e2bb11e2385729b1ebd8bd",
+    "observations.npz": "8d3ea5611878450045a2687295a7b4663f3013e1a48f1966e91fff665c02987b",
+    "limits.json": "0038e4227c51130eec3067ffeb3d79423f95cf23c023a65c710fabe5b4fc6411"
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "jobs": [
+    [
+      "sample_15/d5_at_q5_5/Z/r10",
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    [
+      "sample_11/d5_at_q5_5/X/r10",
+      [
+        3,
+        2,
+        0,
+        1,
+        4,
+        4,
+        1,
+        0,
+        2,
+        3
+      ]
+    ],
+    [
+      "sample_13/d5_at_q5_5/X/r10",
+      [
+        3,
+        4,
+        1,
+        2,
+        0,
+        0,
+        2,
+        1,
+        4,
+        3
+      ]
+    ],
+    [
+      "sample_16/d5_at_q5_5/X/r10",
+      [
+        3,
+        2,
+        0,
+        4,
+        1,
+        1,
+        4,
+        0,
+        2,
+        3
+      ]
+    ],
+    [
+      "sample_08/d5_at_q5_5/X/r10",
+      [
+        0,
+        1,
+        3,
+        4,
+        2,
+        2,
+        4,
+        3,
+        1,
+        0
+      ]
+    ],
+    [
+      "sample_18/d5_at_q5_5/Z/r10",
+      [
+        4,
+        2,
+        1,
+        3,
+        0,
+        0,
+        3,
+        1,
+        2,
+        4
+      ]
+    ],
+    [
+      "sample_10/d5_at_q5_5/X/r10",
+      [
+        1,
+        4,
+        0,
+        2,
+        3,
+        3,
+        2,
+        0,
+        4,
+        1
+      ]
+    ],
+    [
+      "sample_12/d5_at_q5_5/Z/r10",
+      [
+        4,
+        1,
+        3,
+        0,
+        2,
+        2,
+        0,
+        3,
+        1,
+        4
+      ]
+    ],
+    [
+      "sample_16/d5_at_q5_5/Z/r10",
+      [
+        4,
+        2,
+        1,
+        3,
+        0,
+        0,
+        3,
+        1,
+        2,
+        4
+      ]
+    ],
+    [
+      "sample_13/d5_at_q5_5/Z/r10",
+      [
+        4,
+        2,
+        1,
+        0,
+        3,
+        3,
+        0,
+        1,
+        2,
+        4
+      ]
+    ],
+    [
+      "sample_09/d5_at_q5_5/X/r10",
+      [
+        4,
+        3,
+        2,
+        0,
+        1,
+        1,
+        0,
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      "sample_07/d5_at_q5_5/X/r10",
+      [
+        2,
+        4,
+        1,
+        0,
+        3,
+        3,
+        0,
+        1,
+        4,
+        2
+      ]
+    ],
+    [
+      "sample_14/d5_at_q5_5/Z/r10",
+      [
+        0,
+        2,
+        4,
+        1,
+        3,
+        3,
+        1,
+        4,
+        2,
+        0
+      ]
+    ],
+    [
+      "sample_20/d5_at_q5_5/X/r10",
+      [
+        1,
+        4,
+        0,
+        3,
+        2,
+        2,
+        3,
+        0,
+        4,
+        1
+      ]
+    ],
+    [
+      "sample_06/d5_at_q5_5/X/r10",
+      [
+        0,
+        2,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        2,
+        0
+      ]
+    ],
+    [
+      "sample_19/d5_at_q5_5/X/r10",
+      [
+        1,
+        2,
+        0,
+        4,
+        3,
+        3,
+        4,
+        0,
+        2,
+        1
+      ]
+    ],
+    [
+      "sample_11/d5_at_q5_5/Z/r10",
+      [
+        3,
+        2,
+        1,
+        0,
+        4,
+        4,
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    [
+      "sample_20/d5_at_q5_5/Z/r10",
+      [
+        2,
+        3,
+        0,
+        4,
+        1,
+        1,
+        4,
+        0,
+        3,
+        2
+      ]
+    ],
+    [
+      "sample_17/d5_at_q5_5/X/r10",
+      [
+        2,
+        4,
+        0,
+        3,
+        1,
+        1,
+        3,
+        0,
+        4,
+        2
+      ]
+    ],
+    [
+      "sample_18/d5_at_q5_5/X/r10",
+      [
+        2,
+        1,
+        4,
+        0,
+        3,
+        3,
+        0,
+        4,
+        1,
+        2
+      ]
+    ],
+    [
+      "sample_07/d5_at_q5_5/Z/r10",
+      [
+        1,
+        0,
+        3,
+        2,
+        4,
+        4,
+        2,
+        3,
+        0,
+        1
+      ]
+    ],
+    [
+      "sample_17/d5_at_q5_5/Z/r10",
+      [
+        3,
+        2,
+        1,
+        0,
+        4,
+        4,
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    [
+      "sample_12/d5_at_q5_5/X/r10",
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    [
+      "sample_05/d5_at_q5_5/X/r10",
+      [
+        2,
+        3,
+        4,
+        1,
+        0,
+        0,
+        1,
+        4,
+        3,
+        2
+      ]
+    ],
+    [
+      "sample_15/d5_at_q5_5/X/r10",
+      [
+        3,
+        1,
+        2,
+        0,
+        4,
+        4,
+        0,
+        2,
+        1,
+        3
+      ]
+    ],
+    [
+      "sample_05/d5_at_q5_5/Z/r10",
+      [
+        4,
+        3,
+        2,
+        1,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    [
+      "sample_19/d5_at_q5_5/Z/r10",
+      [
+        4,
+        0,
+        3,
+        1,
+        2,
+        2,
+        1,
+        3,
+        0,
+        4
+      ]
+    ],
+    [
+      "sample_10/d5_at_q5_5/Z/r10",
+      [
+        1,
+        0,
+        2,
+        4,
+        3,
+        3,
+        4,
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      "sample_08/d5_at_q5_5/Z/r10",
+      [
+        3,
+        1,
+        4,
+        0,
+        2,
+        2,
+        0,
+        4,
+        1,
+        3
+      ]
+    ],
+    [
+      "sample_14/d5_at_q5_5/X/r10",
+      [
+        3,
+        0,
+        2,
+        4,
+        1,
+        1,
+        4,
+        2,
+        0,
+        3
+      ]
+    ],
+    [
+      "sample_09/d5_at_q5_5/Z/r10",
+      [
+        4,
+        3,
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        3,
+        4
+      ]
+    ],
+    [
+      "sample_06/d5_at_q5_5/Z/r10",
+      [
+        1,
+        3,
+        2,
+        0,
+        4,
+        4,
+        0,
+        2,
+        3,
+        1
+      ]
+    ]
+  ],
+  "workers": 2,
+  "receiver": 1,
+  "period": 11.0,
+  "read_us": 63,
+  "methods": [
+    "pm_plain",
+    "pm_correlated",
+    "pm_progressive",
+    "region",
+    "prefix"
+  ],
+  "platform": "Windows-10-10.0.26300-SP0",
+  "pymatching": "2.4.0",
+  "stim": "1.15.0",
+  "hashes": {
+    "data/willow72/set1/shots/sample_00-d5_at_q5_5-X-r10.npz": "45c0b6156ad77c62871f4a8bf8cda04f79719997adec5194c286092eb7eb759e",
+    "data/willow72/set1/shots/sample_00-d5_at_q5_5-Z-r10.npz": "a0785a433c031ce370cd8ece8494e4a324ef5b9b5013d039be465db0fc3f898c",
+    "data/willow72/set1/shots/sample_05-d5_at_q5_5-X-r10.npz": "4e45b5c7ceb9c4f479482b44aa420b182c4fa9e5fadd5140bbfe62b00fe7da7a",
+    "data/willow72/set1/shots/sample_05-d5_at_q5_5-Z-r10.npz": "a6f4a28e467dd4cb4ba8127276c4c1ecec598bcf75632b016e8fa54d80cd8d12",
+    "data/willow72/set1/shots/sample_06-d5_at_q5_5-X-r10.npz": "8f689951d12e33f60617a86251557810181bd39ddc7b40b526ed7a1d00d50dd7",
+    "data/willow72/set1/shots/sample_06-d5_at_q5_5-Z-r10.npz": "9346f4322da71cec93fabe9c544c6d37b050881b685893cf2a968e70d06e3c1f",
+    "data/willow72/set1/shots/sample_07-d5_at_q5_5-X-r10.npz": "609bfcff9b3f2fb8d142afa4f710baa662411c38a127ccaa7f31c436c973c601",
+    "data/willow72/set1/shots/sample_07-d5_at_q5_5-Z-r10.npz": "3c413ac2c200564f605a37be92d1820cb0b76284f5aca6f6c54159ea0363a0e9",
+    "data/willow72/set1/shots/sample_08-d5_at_q5_5-X-r10.npz": "23019cb76fe2401c94aa27828a4b21330e0f8ffc088ac6f8b5f6dfb2c2141a68",
+    "data/willow72/set1/shots/sample_08-d5_at_q5_5-Z-r10.npz": "d8c577df3e08d17dbe661e5a70099fc0d0fa33380a957f5c35b0de075f2ac598",
+    "data/willow72/set1/shots/sample_09-d5_at_q5_5-X-r10.npz": "33aaf4d66364d6d0b80e2cac3b0405041884dddfac64292f422a4c62a9b0c91b",
+    "data/willow72/set1/shots/sample_09-d5_at_q5_5-Z-r10.npz": "a70cbdb5cae1926bd2d66c51325fbd5b7d667fc6fb7632a5535432ba4c6c7ff7",
+    "data/willow72/set1/shots/sample_10-d5_at_q5_5-X-r10.npz": "e066d7451969adcb9788c65fe2b8ff9bfa496c4c8d9d384a657b538d11d48931",
+    "data/willow72/set1/shots/sample_10-d5_at_q5_5-Z-r10.npz": "ff4596b2de92f4b3a513ceca542da06238aab098254634be47a28e8898a9d52a",
+    "data/willow72/set1/shots/sample_11-d5_at_q5_5-X-r10.npz": "7aca94b566dad3504f84e8d55a98333e2c14adbe231a7d9dfe6667a1fbebea38",
+    "data/willow72/set1/shots/sample_11-d5_at_q5_5-Z-r10.npz": "d37a3c38d5715d18b9cc06db72594e37ac5d90930adf425628160136eb40e4a1",
+    "data/willow72/set1/shots/sample_12-d5_at_q5_5-X-r10.npz": "eea138e41514a17cfd99f66f110c51e89d0b095ea2a343425ab9eb2e7d61cb64",
+    "data/willow72/set1/shots/sample_12-d5_at_q5_5-Z-r10.npz": "3f5c586e9eb19d46a44b75375d67e28cfe448ad2c64b28349cbb6fb5cc0d5848",
+    "data/willow72/set1/shots/sample_13-d5_at_q5_5-X-r10.npz": "3b45b36b9f308ab1ec5e53825cf82109b32bd57199be34edda0aeefc917582cf",
+    "data/willow72/set1/shots/sample_13-d5_at_q5_5-Z-r10.npz": "da484c634b41d2c5fa95d27ab7d71b290c8d925b9ca49bdde3b4ddf8dafcd60f",
+    "data/willow72/set1/shots/sample_14-d5_at_q5_5-X-r10.npz": "4da3b9baca06d1781421ed9abaefcb832e93b047ee9e8c1f092e68aa5040a1b3",
+    "data/willow72/set1/shots/sample_14-d5_at_q5_5-Z-r10.npz": "1bec37a937560cbcbca1a164554e1b0005d2d1a7ae01f166c2c3cd95050c7106",
+    "data/willow72/set1/shots/sample_15-d5_at_q5_5-X-r10.npz": "069ba339f13ae6f761825a47b289576fa6c11ae5e1d37588a0a107d200c41c3b",
+    "data/willow72/set1/shots/sample_15-d5_at_q5_5-Z-r10.npz": "220bd7097a67d85f6bbddc647b7b4e2e13f4400dd9e6467b09ca60fc1deb9c29",
+    "data/willow72/set1/shots/sample_16-d5_at_q5_5-X-r10.npz": "941151b3ef253ab6cbb225b554d42ad702404b2dc7b21ad4643959192746b9ad",
+    "data/willow72/set1/shots/sample_16-d5_at_q5_5-Z-r10.npz": "103723bd747dc5271571cffd7c1d0f5ae07022c7bd09aa741e2d142b309424f2",
+    "data/willow72/set1/shots/sample_17-d5_at_q5_5-X-r10.npz": "8aed41452f957f96bfd65cbfac09f9a6b4af5ae14b93f39a4dcee671d510b917",
+    "data/willow72/set1/shots/sample_17-d5_at_q5_5-Z-r10.npz": "3cdf4f3c77a430573e1e3d9bf0d6e486b34b8078c47a413a69f8a937da7ff50e",
+    "data/willow72/set1/shots/sample_18-d5_at_q5_5-X-r10.npz": "84cf62f99618040fa7fb2f9411d1a25dad80f7a2feab638cb7cc9ee0a47eef8a",
+    "data/willow72/set1/shots/sample_18-d5_at_q5_5-Z-r10.npz": "4945969498c31bdb70f5eb17bb545968da733a38eb33d07531e79800eb28185a",
+    "data/willow72/set1/shots/sample_19-d5_at_q5_5-X-r10.npz": "fb6533ee1e434c8ec104d959fd46617f7c611b3c5ec783521a2604873c3350ab",
+    "data/willow72/set1/shots/sample_19-d5_at_q5_5-Z-r10.npz": "b9b57fbf51d54e50111c7a7d75c3ff93339fb936e8b1be44b67c2268ffd97b50",
+    "data/willow72/set1/shots/sample_20-d5_at_q5_5-X-r10.npz": "192fcbf54de2455de9bc82bf2c64e630406ea0ee52090c230ed240228aa82503",
+    "data/willow72/set1/shots/sample_20-d5_at_q5_5-Z-r10.npz": "2cd59218a2a2ab3723f5deac7791f25c362e99e3bd05febfe7abcce84f27df6a",
+    "src/build.py": "6ed6a89f498f79c80fd12fd565eafbef32a60bd93631e053df030cea2539e99e",
+    "src/compact_sum.h": "b818154ba2c65f1229d5061df8d5389daf6259f5cf91c48da86e560d910c912a",
+    "src/compete.h": "2df6830df8817363eee1393fc68f7585e6c820b8a9893daea9b56709018d1954",
+    "src/deps/PyMatching-2.4.0/src/pymatching/fill_match.h": "21388560c0bcb35d8570eedff7f40e826e966b4d81ab9640e1573c4cd46ecefc",
+    "src/deps/PyMatching-2.4.0/src/pymatching/perf/main.perf.cc": "c73901ed2ac61ae3363596e55dc853037457d624792273af61e3be42dedc6e4c",
+    "src/deps/PyMatching-2.4.0/src/pymatching/perf/util.perf.cc": "b8d590a968dcc9a8fa4ceefb76823f73b95fe56f88a7f8cd56469a3181a4453a",
+    "src/deps/PyMatching-2.4.0/src/pymatching/perf/util.perf.h": "0c48373173444f9f30d672c9d0ea9dc2b737447809ad075a9ea38f88c5d7c504",
+    "src/deps/PyMatching-2.4.0/src/pymatching/pymatching.pybind.cc": "ac87095686b3a458d4f830f847108aa1573fc054194b0573fca9fb79386841ca",
+    "src/deps/PyMatching-2.4.0/src/pymatching/rand/rand_gen.cc": "51dc09f9285c1f871e01359ad8c1c524acc80c8ebc61c0bccaab915069f423be",
+    "src/deps/PyMatching-2.4.0/src/pymatching/rand/rand_gen.h": "b33f6f453de00f2ddb2e190d9ae8be6cb43fe20de9e2df86a62ee0b996658d7f",
+    "src/deps/PyMatching-2.4.0/src/pymatching/rand/rand_gen.pybind.cc": "030d40445589f267257d4bd1e7a4111522463c2c2d2824c58414d1d7ee9c61ff",
+    "src/deps/PyMatching-2.4.0/src/pymatching/rand/rand_gen.pybind.h": "609d86280b9857051686b2e0b77c3fd9cbdbdc6219126c3c6012ef8125363e4a",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/arena.h": "e674335570351d1b11204467de179bca90270e3c948dbf07dd6101e89496dda4",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/diagram/animation_main.cc": "33ffe541b46a83539fe8a1ad391b3e2db3dc1c4ca6adfd64365825b3b83b32af",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/diagram/animation_main.h": "6c91c7b927b9aa75b172a660b721f39bc33a8646eb8da98ef53ba2c69aaf6b44",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/diagram/mwpm_diagram.cc": "506f49d132ca48237f866c5182ea85c022ba8beb73c0a87be0caa90ad9215c9c",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/diagram/mwpm_diagram.h": "b357548f15e7388503c62c5d9f90df064be2e9ff0a816fe5e4d382cd9b8f1f42",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/diagram/mwpm_diagram.test.cc": "aae7e3a51785837b40072d359d8824f8b42e8c26e8cb766fa870381c7cd76a49",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/implied_weights.h": "ddd989428ac7622bff1aed7821ae2e746a5d0b24c6239b87ec1198154b7d61cd",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/mwpm_decoding.cc": "6489394bb92008434708802eb258224a5e9b4655e152e339c7867d7801a982f7",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/mwpm_decoding.h": "ae72917c737be32bab8a29c5bcfcbe66b6fe74992f8a6721e4ec783873a6f3a4",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/mwpm_decoding.perf.cc": "5e1f416b4a5a9687405d2e02bdc4f76e456124285b1389ce8fce2e481ea5bb14",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/mwpm_decoding.test.cc": "6bb65a57e4dcab51277a0d91e666fd4bdcbd7c338fa37a81d60b0ebfdc97d2c7",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/namespaced_main.cc": "f6c8c7032c44bcacf66d07db51e9ea3e38141a4b379ad365997ffb6dd52010f9",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/namespaced_main.h": "a4915275f2624ff1f6b9bc15dcef8b5a35b07515fcbe98f58f25d1d33a5749a9",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/namespaced_main.test.cc": "a700423c47c20f6d246b327e0737690af6b5129c6476d4b5dc474e00c563de12",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/user_graph.cc": "f3f10c3762e8f64348bc650ff75a43e07b8cd51e927c88a21f4000e23c888b2b",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/user_graph.h": "9666b5caecb6ab74e03aedda4c3c9e5865585e43a6012b894b26f64aeca1a52d",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/user_graph.perf.cc": "a17257150f9ce2a4b88838b07f3851067959918baf9416436cb67d9c27f91c7f",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/user_graph.pybind.cc": "b2d61432fd74014940086b9d9c14ff0c3fabac55effa7ce46195b14ed8a984b7",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/user_graph.pybind.h": "d4cff5774fc4aaa4aeadfe90b624c0e74add6f53e19f6f373dfe9010f7a115fb",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/driver/user_graph.test.cc": "cd9a6b0a45e52a3550d8ba7d0148e424cbfdba26d9f1447b6a9676e2a72adfcd",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/detector_node.cc": "ebb1e607995664dbff2affb993eed8b67d5205c4cbe207e43c5f1079afba5367",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/detector_node.h": "94050584ccb75c497b5b43fd49870511649f3228a7624a63b05e781f29d2ee3f",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/detector_node.test.cc": "e4b230bad43d2c87564d2da4061b7ed9f49031c421a4b4ed50a5bc899a32e63f",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/graph.cc": "1eb8b9b93faa838047ad80117be2cafcdba73a285c19219bd5aa32f6d9ef2265",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/graph.h": "510fc55e6869c115b1a72ab4a3a9eb4e6e0749447907d0c5938a9bdd329591a7",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/graph.test.cc": "27b2c1fd19a12dd0f6f733a8f9b81cc9469f4aa2632d601dcd0442f23b3ca566",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/graph_fill_region.cc": "bc2a27b2fbf3eed67124c8a4d55c7d9f6512c013183be7e1d3c04467a20870db",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/graph_fill_region.h": "cd5031740bd3e0d6c0f8ce97ed845f513e9f82831163cb880fc5466320e8e153",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/graph_fill_region.test.cc": "7be2bb5b937e97f212b5da577196d83cdf216370235bd178bdc7ef51cacb65a4",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/graph_fill_region.test.h": "e999d9b93eded4cba6ec586b037e5880e6a6bf6ee45948af3033098f489b8f85",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/graph_flooder.cc": "cf087153c83c2bb2124c3601032731a2a7d54b9e75b56b685ec905ef8afbaa12",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/graph_flooder.h": "62a7124e357c5cc7eca5f52761c9ca8221e6018e8e6649c4c6d9622a18835c83",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/graph_flooder.test.cc": "6ac64ebc232d85386278e479eeeac871ea44c3dee957cace6496f54f78d6c3d6",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/match.cc": "b356b70ac3d878f57b2ad2cbddcc3c2ea198f818bc93f08fb487a3f03064a071",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/match.h": "ff1938b152fb0e00baff31a585086a3fb54632618b55204589a40bc3ee4d0429",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder/match.test.cc": "3abf85ebd9a710e3ee3fd2bf652a48f70876c01afcceea36c695fe53f60b304d",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/compressed_edge.cc": "5525e9b5b6be6e0a32fb92628e356b0f84fdfe6c7eced549c0e3eba5cdbe9839",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/compressed_edge.h": "83790ebda8f103f908b7c229211e0685532e02ca39ccecdd083994cacdb80c69",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/compressed_edge.test.cc": "e77b549ddf14a08a691a188865627b7ef4f837ef9e82b4f4d446acb15733c6cd",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/mwpm_event.cc": "592eda3604ba0d89de13f74c5c78ee3729f3df1d09a6002244e6cb3a1a8f47ac",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/mwpm_event.h": "fedd5ae30fdac325a14d1c2e2fbdc13ff239f1b739e600b1144127f1645648fd",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/mwpm_event.test.cc": "1704ed3bd162119a7c3f723a04c340636ecdfba0998b3a8300aedb99b7144f9d",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/region_edge.cc": "6019931e99ba121947a3a8861f0b90caf8b8702c9400a3cf56f436827a3decab",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/region_edge.h": "06fbffae016b55cbba7da526bf4cac3d8560ee6e2675061fbc13025029639e8c",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/varying.h": "fdfca29136ded094bbc9b8ebdf39908dfd074c91c6235ecd7e4cb900e5bf8d65",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/varying.perf.cc": "40db4fdbe6524cb3358d113be52ba362b2e6971cd3a82f67b2307855af16a976",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/flooder_matcher_interop/varying.test.cc": "81c2965a7d4bd1d63ec70229e09c7d3ecf663394b1367b6473ebd59dc71ba82d",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/ints.h": "6ad9fd0c1d302b252a39494e76f86226183510d1f6ecca0930731e1a2deb8458",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/matcher/alternating_tree.cc": "6cd6805ad1e82af194d0e74a897b2f0f4bf817263df8419085129c7b550fea00",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/matcher/alternating_tree.h": "dc2cb5f2452fddfc6ae04d7b3b4606bea77214a9c82045c013c7d04f98fa210c",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/matcher/alternating_tree.test.cc": "382039fe8924a42a0e342849b40fa74bc428040ca2031231b4225d2e3167f515",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/matcher/mwpm.cc": "eaea704f7dfcdb7f580891b30e65d8df583064d7b3be7acc5d446063f743d6c3",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/matcher/mwpm.h": "2c6ac795e47d2e56f7fa2b8c6524c0108c96f839f29591cf94e7cd94da52bc2c",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/matcher/mwpm.test.cc": "30b5293937dcfc900c022d707e0d9f13050ab0316a2ef34e4e48b9e3cea179a8",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/search/search_detector_node.cc": "d48f38a76f7ad69fa6abdd118def78ba4e37dc7a5fb405ebbf046f4b5e7afafd",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/search/search_detector_node.h": "f93385f9d5864bbf76a33704adba1ae1a1d062b1fa8c8a8177d133727283e81f",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/search/search_flooder.cc": "3ca32f5f46bb81874572726e6a6eeda0d06cea76cc586243ea8305a5c7518909",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/search/search_flooder.h": "7bd7809834ad94b83013200d17ace146b9936aa78f9f0e6dce3f8d7b4d83c9ad",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/search/search_flooder.test.cc": "46c92dcfcd97018070d9759cf06300ef04dd04107613f3680c8d3caefff45a20",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/search/search_graph.cc": "8f55a3c45ecd8b871c130b0f100c8c13cbbeaf547e290347e08478f74c33316f",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/search/search_graph.h": "b56e729b6f18a35c79a977d001e2d3f305fffba28cc06f9c29bbe1ca937933fe",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/search/search_graph.test.cc": "a81d7b395228b94bfc8902fa9b0d61d33703021b8cc78885416ac6bd3d36a3a0",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/tracker/cyclic.h": "2feed427d2f5444121ee3045646ae227603717355fbc954777d010aebf738b46",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/tracker/cyclic.test.cc": "2f41e8bd2108cdfb18a08dc55cb380a7da927a4583ba2b5a50bf92e809ef84a2",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/tracker/flood_check_event.cc": "4818aef56793ee78cb2925b0f16ce862df4f0cc8735a872367f10e0c2daf555a",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/tracker/flood_check_event.h": "0d529a8ed4f8c031ec8e1f7c76b307501ef290db07d7a4b9131ab937b9e39730",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/tracker/flood_check_event.test.cc": "a585ec65c726cd3025b6154e7536ca9899c7524be44220aced36aaccdff8a184",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/tracker/queued_event_tracker.h": "c9aeac4669f90b76b9359067d3b26f3432d5b81270c810c013b798a90b9213e4",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/tracker/queued_event_tracker.test.cc": "d4b3bb583584abda4af69b32ee3b057d2bb5ad95986544218fbe04b1134e2b19",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/tracker/radix_heap_queue.h": "e3c8de37d6eebcb44f6664943edcac071337a37fb1b7d0eb382f1ace9ca8f0ea",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/tracker/radix_heap_queue.perf.cc": "9ad8b99998af32b596f88fdbd504c3f5cdd2cb20b17adfc6256a23642cf321ad",
+    "src/deps/PyMatching-2.4.0/src/pymatching/sparse_blossom/tracker/radix_heap_queue.test.cc": "192dd812d8b2fa37932a6c73323dd2c888fc535ef71b46626afeb4b8927c86db",
+    "src/dispatch.hpp": "204f6cd6378b65bda7901f2bdb7a7b1da1f09a8c6f29ed489b4480b9f56fd00a",
+    "src/external.cpp": "a272f1c8587203ecc8696762ab890d1c9b5bd20220fe04bb9cc8f3d7b45ef442",
+    "src/external_run.py": "f47ba1550179b2267582b4f63b3b9489cfc8f1c066403f1bc71e3dc23895575f",
+    "src/layer_profile.h": "c9ad85c191555c42d505584f91034115902f5cc4e43f674e444f3a0a72021105",
+    "src/likelihood.h": "c522add42e355430ed1415def626e5d87adc4af8f90b97f901fa512eacd76027",
+    "src/online.h": "b6c57fa25c50ac71013d494e46423b57b0fd933caeacdc98ee045785c1070f2b",
+    "src/path_table.h": "c12dd2a5622b215c1f0440fce503dc705d9ddb43abc58fceb648cc64922e660b",
+    "src/reachable.h": "49fdc8f01254884e058bcdd159a28080d222256af19055048383d3aabacf6b78",
+    "src/receipt.h": "c6d7c6ca068315dfd53680093688f476e498689a263b423a061f4054c895ee5b",
+    "src/resident_pass.h": "29b89829953df3a8d36532cb8979a47f01e245101396ae893c18245109d05094",
+    "src/resident_region.h": "09b7727c3d9d5c9e3d319314d9b676fcbabd0695c7344e87c93800f2fc73ed8f",
+    "src/series_run.py": "1975fefcbbfaeb2ba2609f1519875dc31fd0227db2ac0d69164ee5e8222d5581",
+    "src/ticket.h": "7728110036531b68d5908db62cd3790dca6272a11252fb22e3df17f5300b6094",
+    "src/trellis.h": "9d0dc74140f37941fbbcaaa0376791b0c192343d1bc65af22b328e1260a7b958",
+    "src/vendor/external.dll": "a985c3c979c59a39797c1efbaef6d2ea69fbcdd1e81399534adc4a1a8d8ab060",
+    "src/width_control.h": "7eea1cdc71fb7ac37ceb9858c382da094dc857a160f07f098fd6f8b0ac554688",
+    "src/window_pass.h": "413cb039bd1c42d0732745817a7d128ff773777733f6b18002f07e408d08b2ac",
+    "src/windows.cpp": "c463611f5eec24306cd423127959609ebf3d0bc07de59a3bf5a538c7899363cd"
+  }
+}

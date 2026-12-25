@@ -1,0 +1,26 @@
+section,metric,value,unit
+willow72,requests,3200000.0,two-worker requests at 63 us
+willow72,region_failed,108831.0,deadline failures
+willow72,prefix_failed,112466.0,deadline failures
+willow72,region_gain_vs_prefix,3635.0,fewer failures
+willow72,relative_gain_vs_prefix,0.032320879199046824,fraction of prefix failures
+willow72,region_gain_vs_last,43185.0,fewer failures
+willow72,relative_gain_vs_last,0.2840819387432902,fraction of last failures
+willow72,region_gain_vs_disagreement,1029.0,fewer failures
+geometry,disconnected_records,1362871.0,records
+geometry,disconnected_fraction,0.851794375,fraction of records
+geometry,certificate_mismatches,0.0,records
+geometry,agreement_net_gain,994.0,corrections
+geometry,disagreement_net_gain,2995.0,corrections
+external,independent_region_failed,105519.0,deadline failures
+external,independent_prefix_failed,109209.0,deadline failures
+external,independent_region_gain_vs_prefix,3690.0,fewer failures
+external,independent_relative_gain_vs_prefix,0.033788424030986454,fraction of prefix failures
+sensitivity,prefix_minimum_gain_46_80_us,2177.0,fewer failures
+sensitivity,prefix_minimum_half_loss_gain_46_80_us,2223.0,wrong + miss/2
+sensitivity,last_minimum_gain_46_80_us,22511.0,fewer failures
+sensitivity,last_minimum_half_loss_gain_46_80_us,8221.5,wrong + miss/2
+published_hardware_timing,rounds_9_mean_us,0.48311355022222224,per-round microseconds
+published_hardware_timing,rounds_9_p999_us,1.6704028444444554,per-round microseconds
+published_hardware_timing,rounds_25_mean_us,0.7965765836800001,per-round microseconds
+published_hardware_timing,rounds_25_p999_us,2.507264,per-round microseconds

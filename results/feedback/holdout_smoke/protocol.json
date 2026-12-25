@@ -1,0 +1,34 @@
+{
+  "first": 5000,
+  "last": 5999,
+  "methods": {
+    "1": "prefix",
+    "2": "queue",
+    "20": "guard",
+    "21": "self",
+    "22": "fixed",
+    "24": "lookahead",
+    "25": "one"
+  },
+  "budgets": [
+    11,
+    22,
+    63
+  ],
+  "workers": 2,
+  "period": 11,
+  "samples": [
+    "sample_00/d5_at_q5_5/X/r10",
+    "sample_00/d5_at_q5_5/Z/r10"
+  ],
+  "prior": "set 1 sample 00",
+  "source": "10.5281/zenodo.13273331",
+  "hashes": {
+    "feedback_holdout.py": "980bb8c9f10e3119f822433e1caaa2762098cd16def6931e688abd5ba715f4b0",
+    "feedback_policy.py": "1b44ec26921989cd6fe04c729316a68a385f130428a1cb5533677bb86df40bfc",
+    "feedback_run.py": "4631f559fb9a82cfdf7581464341de7eeea425e6ad07c320792cf3a45afa0d74",
+    "feedback.dll": "fb42257ed4d95aea10207dd9666a98ad7eed35d062139ac7571e801ee672e62c",
+    "observations.npz": "8d3ea5611878450045a2687295a7b4663f3013e1a48f1966e91fff665c02987b",
+    "limits.json": "0038e4227c51130eec3067ffeb3d79423f95cf23c023a65c710fabe5b4fc6411"
+  }
+}

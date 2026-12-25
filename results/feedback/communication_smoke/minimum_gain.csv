@@ -1,0 +1,6 @@
+collection,distance,units,requests_per_order,control,control_failed,ranked_failed,wrong_saved,misses_saved,nominal,bounded,pooled
+1,5,1,500,expanded,58,37,15,6,10.0,8.0,21.0
+2,5,1,500,adaptive,44,38,8,-2,2.0,2.0,6.0
+3,3,1,500,prefix,46,46,0,0,0.0,-2.0,0.0
+3,5,1,500,expanded,55,54,3,-2,-20.0,-20.0,1.0
+3,7,1,500,reduced,104,76,44,-16,4.0,4.0,28.0

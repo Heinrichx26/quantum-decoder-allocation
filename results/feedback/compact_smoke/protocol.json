@@ -1,0 +1,43 @@
+{
+  "methods": {
+    "2": "queue",
+    "20": "guard",
+    "21": "fixed",
+    "22": "conditional",
+    "25": "plain"
+  },
+  "workloads": [
+    [
+      1,
+      "sample_00/d5_at_q5_5/Z/r10"
+    ],
+    [
+      2,
+      "sample_00/d5_at_q5_5/X/r10"
+    ],
+    [
+      2,
+      "sample_00/d5_at_q5_5/Z/r10"
+    ],
+    [
+      1,
+      "sample_00/d5_at_q5_5/X/r10"
+    ]
+  ],
+  "deadlines": [
+    11,
+    22,
+    63
+  ],
+  "workers": 2,
+  "period": 11,
+  "link": 3.0340032,
+  "source": "10.5281/zenodo.13273331",
+  "hashes": {
+    "feedback_compact.py": "02d902238d921cbfd5791f2af5b70a49b8ce5a8c71f6ec6056e9224d1c378ac9",
+    "feedback_fit.py": "c7787d4e49cde5b77ff73addeb2b2086d3c701c351b1b48e378d396479a16e9a",
+    "feedback.dll": "fb42257ed4d95aea10207dd9666a98ad7eed35d062139ac7571e801ee672e62c",
+    "observations.npz": "8d3ea5611878450045a2687295a7b4663f3013e1a48f1966e91fff665c02987b",
+    "limits.json": "eb63ee7383577eb15910fd90f12001a9db7745beaa4f1c2cff74013f1ef7e1b7"
+  }
+}

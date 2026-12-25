@@ -1,0 +1,150 @@
+{
+  "deadline_us": 11,
+  "period_us": 11,
+  "worker_budget_us": 8,
+  "overhead_us_low_nominal_high": [
+    2.5144,
+    3.034003199999999,
+    3.0504
+  ],
+  "methods": {
+    "1": "prefix",
+    "2": "queue",
+    "20": "guard",
+    "21": "fixed",
+    "22": "conditional",
+    "24": "one",
+    "25": "plain",
+    "10": "native",
+    "11": "correlated",
+    "12": "progressive",
+    "33": "adaptive",
+    "36": "expanded",
+    "40": "reduced",
+    "57": "weighted"
+  },
+  "fits": {
+    "2": {
+      "fixed": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "conditional": [
+        2,
+        2,
+        3,
+        2,
+        5,
+        4,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4
+      ],
+      "fixed_loss": 10719,
+      "conditional_loss": 10682
+    },
+    "4": {
+      "fixed": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "conditional": [
+        2,
+        3,
+        4,
+        4,
+        5,
+        4,
+        0,
+        0,
+        0,
+        4,
+        4,
+        4
+      ],
+      "fixed_loss": 10486,
+      "conditional_loss": 10484
+    },
+    "8": {
+      "fixed": [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "conditional": [
+        2,
+        3,
+        4,
+        4,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "fixed_loss": 10428,
+      "conditional_loss": 10427
+    }
+  },
+  "calibration": "160000 profiles from set 1 samples 01--04",
+  "jobs": [
+    [
+      1,
+      "sample_00/d5_at_q5_5/X/r10"
+    ],
+    [
+      2,
+      "sample_01/d5_at_q5_5/X/r10"
+    ],
+    [
+      3,
+      "d3_at_q10_7/X/r10"
+    ],
+    [
+      3,
+      "d5_at_q4_7/X/r10"
+    ],
+    [
+      3,
+      "d7_at_q6_7/X/r10"
+    ]
+  ],
+  "group_seed": 90271,
+  "seed": "90271 + collection ID + CRC32 of group",
+  "binary_sha256": "4e208e479c595c1a7d91bdce0cd68fde3a03a1c380b25a4f6bb37f6511b6b21f"
+}

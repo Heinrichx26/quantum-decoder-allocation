@@ -1,0 +1,77 @@
+{
+  "methods": {
+    "1": "prefix",
+    "2": "queue",
+    "20": "lookahead",
+    "24": "guard",
+    "25": "plain"
+  },
+  "samples": [
+    "sample_17/d5_at_q5_5/X/r10",
+    "sample_18/d5_at_q5_5/Z/r10",
+    "sample_09/d5_at_q5_5/Z/r10",
+    "sample_16/d5_at_q5_5/X/r10",
+    "sample_10/d5_at_q5_5/X/r10",
+    "sample_08/d5_at_q5_5/Z/r10",
+    "sample_05/d5_at_q5_5/X/r10",
+    "sample_14/d5_at_q5_5/X/r10",
+    "sample_20/d5_at_q5_5/X/r10",
+    "sample_12/d5_at_q5_5/X/r10",
+    "sample_07/d5_at_q5_5/Z/r10",
+    "sample_05/d5_at_q5_5/Z/r10",
+    "sample_06/d5_at_q5_5/X/r10",
+    "sample_18/d5_at_q5_5/X/r10",
+    "sample_08/d5_at_q5_5/X/r10",
+    "sample_15/d5_at_q5_5/X/r10",
+    "sample_11/d5_at_q5_5/X/r10",
+    "sample_14/d5_at_q5_5/Z/r10",
+    "sample_19/d5_at_q5_5/X/r10",
+    "sample_12/d5_at_q5_5/Z/r10",
+    "sample_10/d5_at_q5_5/Z/r10",
+    "sample_13/d5_at_q5_5/Z/r10",
+    "sample_07/d5_at_q5_5/X/r10",
+    "sample_20/d5_at_q5_5/Z/r10",
+    "sample_19/d5_at_q5_5/Z/r10",
+    "sample_16/d5_at_q5_5/Z/r10",
+    "sample_15/d5_at_q5_5/Z/r10",
+    "sample_11/d5_at_q5_5/Z/r10",
+    "sample_06/d5_at_q5_5/Z/r10",
+    "sample_13/d5_at_q5_5/X/r10",
+    "sample_17/d5_at_q5_5/Z/r10",
+    "sample_09/d5_at_q5_5/X/r10"
+  ],
+  "settings": [
+    [
+      1,
+      11
+    ],
+    [
+      1,
+      22
+    ],
+    [
+      1,
+      63
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      2,
+      22
+    ],
+    [
+      2,
+      63
+    ]
+  ],
+  "period": 11,
+  "source": "10.5281/zenodo.13273331",
+  "hashes": {
+    "feedback_guard.py": "5376a21c9fe8d6bcef6a91b464bb005977a2f099afb0f4e2ed81b5ae543355d2",
+    "feedback_policy.py": "1b44ec26921989cd6fe04c729316a68a385f130428a1cb5533677bb86df40bfc",
+    "feedback.dll": "fb42257ed4d95aea10207dd9666a98ad7eed35d062139ac7571e801ee672e62c",
+    "observations.npz": "8d3ea5611878450045a2687295a7b4663f3013e1a48f1966e91fff665c02987b"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "source_datasets": {
+    "willow72": "10.5281/zenodo.13273331; d5 fixed patch, X/Z, samples 05-20, 1.6 million distinct shots",
+    "google105": "10.5281/zenodo.13273331; held d3/d5/d7 traces, 840,000 distinct shots"
+  },
+  "deadline_us": 63,
+  "release_period_us": 11,
+  "deadline_definition": "reference replay deadline anchored to the published d5 decoder-return latency; sensitivity evaluated over 46-80 us",
+  "data_independence": "methods share acquisitions; mirrored method order and block resampling preserve paired design",
+  "headline": {
+    "requests": 3200000,
+    "region_failed": 108831,
+    "prefix_failed": 112466,
+    "region_gain_vs_prefix": 3635,
+    "relative_gain_vs_prefix": 0.032320879199046824,
+    "region_gain_vs_last": 43185,
+    "relative_gain_vs_last": 0.2840819387432902,
+    "region_gain_vs_disagreement": 1029
+  },
+  "files": {
+    "capacity": "results/capacity/series/{totals,paired,continuous}.csv",
+    "region_certificate": "results/regions/series/checks.csv",
+    "official_baselines": "results/external/series/{totals,paired,checks}.csv",
+    "cross_dataset": "results/tickets/held/outcomes.csv"
+  }
+}

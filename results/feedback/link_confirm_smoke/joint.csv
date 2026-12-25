@@ -1,0 +1,4 @@
+length,comparisons,replicates,minimum,radius,lower,upper,one_sided_lower
+1,10,100,0.5,0.0,0.5,0.5,0.5
+2,10,100,0.5,0.0,0.5,0.5,0.5
+4,10,100,0.5,0.0,0.5,0.5,0.5

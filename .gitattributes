@@ -1,0 +1,15 @@
+*.py text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.svg text eol=lf
+*.pdf_tex text eol=lf
+*.drawio text eol=lf
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.npz binary
+*.pdf binary
+*.png binary
+results/feedback/**/*.json -text whitespace=cr-at-eol
+results/feedback/**/*.csv -text whitespace=cr-at-eol

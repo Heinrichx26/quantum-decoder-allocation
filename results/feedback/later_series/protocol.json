@@ -1,0 +1,6 @@
+{
+  "replications": 20000,
+  "source_sha256": "d58e68a53bb566d88455ba7af2e174fa843d69e1dae4c83395c40c3b496a6c1b",
+  "block_length": 4,
+  "analysis_sha256": "5b936a835d4770bb5b499ebfb38532c30f9e63e6abb1d020997d402cdf0d2bb0"
+}

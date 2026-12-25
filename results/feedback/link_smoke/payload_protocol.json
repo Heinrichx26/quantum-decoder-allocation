@@ -1,0 +1,8 @@
+{
+  "replicates": 100,
+  "block_pairs": 2,
+  "seed_base": 92084,
+  "analysis_sha256": "feb532a277021c45a03b6c72167d2532d9768ae1d81387c4899c81006d606701",
+  "controls": "first and latest at equal reservations, arrivals and cutoff",
+  "simultaneous": "all decoder and guard combinations within a window and collection"
+}

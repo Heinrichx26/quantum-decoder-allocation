@@ -1,0 +1,74 @@
+{
+  "count": 250,
+  "start": 13500,
+  "methods": {
+    "51": "single",
+    "57": "weighted",
+    "62": "compiled",
+    "63": "direct",
+    "65": "eight"
+  },
+  "period_us": 11,
+  "workers": 2,
+  "budget_us": 8,
+  "scale": 10000000,
+  "latency_ticks": 30340032,
+  "service_ticks": [
+    0,
+    1000000,
+    2500000,
+    5000000,
+    10000000,
+    15000000,
+    20000000,
+    25000000,
+    30340032
+  ],
+  "random_seed": 64128,
+  "jobs": [
+    [
+      2,
+      "sample_01/d5_at_q5_5/Z/r10"
+    ],
+    [
+      1,
+      "sample_05/d5_at_q5_5/Z/r10"
+    ],
+    [
+      2,
+      "sample_02/d5_at_q5_5/Z/r10"
+    ],
+    [
+      1,
+      "sample_06/d5_at_q5_5/Z/r10"
+    ],
+    [
+      1,
+      "sample_05/d5_at_q5_5/X/r10"
+    ],
+    [
+      1,
+      "sample_06/d5_at_q5_5/X/r10"
+    ],
+    [
+      2,
+      "sample_01/d5_at_q5_5/X/r10"
+    ],
+    [
+      2,
+      "sample_02/d5_at_q5_5/X/r10"
+    ]
+  ],
+  "binary_hash": "4e208e479c595c1a7d91bdce0cd68fde3a03a1c380b25a4f6bb37f6511b6b21f",
+  "inputs": {
+    "2_sample_01_Z": "3dbbf26612d4c417236df18eda7298c74ba63b576f8e7941d6678408e9165228",
+    "1_sample_05_Z": "f7ac761b9175685ddd34283e6b3998fb2cf766355d6aecf6519133838c3e2ffb",
+    "2_sample_02_Z": "72fcf765db4dd80980a4c60e85a42e56065ca34e69a6b65c8e4a11cc4f2315de",
+    "1_sample_06_Z": "d9d3e6b4f99b60026a8c2b97395b78dce5c46f7cfa0bfdd82b03510a1e475196",
+    "1_sample_05_X": "c4c8fc92a4dae07ed6197d7177d542524b3c48d75ff3115437748f192f425e41",
+    "1_sample_06_X": "d62571f18b8c4e3b1753d6eb9a4097e000853ff341b0401a346dcb7e41dededd",
+    "2_sample_01_X": "6d8f35de7f1bb5681aceb2b2e3204e2080bf02a7642d276be3a50f71251ca0f4",
+    "2_sample_02_X": "3ff4eba9b431e8d45479b4ab5dd9aaaaf0dbf3ecc9657c1d2dac577691cc9b81"
+  },
+  "trace_hash": "f8fa37addf347b4a73b943781492d98e0a86aecefd71040e5cc207ba9ef5f63f"
+}

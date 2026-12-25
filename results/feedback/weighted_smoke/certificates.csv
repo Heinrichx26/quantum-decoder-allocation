@@ -1,0 +1,5 @@
+collection,group,sampled,eligible,conditional,joint,flip,false_cert,truncated,joint_truncated
+1,sample_00/d5_at_q5_5/X/r10,60,40,34,23,0,0,32,17
+1,sample_00/d5_at_q5_5/Z/r10,60,35,32,17,0,0,32,14
+2,sample_00/d5_at_q5_5/X/r10,60,21,14,7,0,0,20,6
+2,sample_00/d5_at_q5_5/Z/r10,60,14,9,3,0,0,13,2

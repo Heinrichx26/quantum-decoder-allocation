@@ -1,0 +1,59 @@
+{
+  "phase": "smoke",
+  "methods": [
+    1,
+    2,
+    9,
+    20,
+    21,
+    22,
+    24,
+    25,
+    23
+  ],
+  "host": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "jobs": [
+    [
+      "d5_at_q4_7/X/r10",
+      [
+        [
+          2,
+          11,
+          33
+        ]
+      ]
+    ],
+    [
+      "sample_00/d5_at_q5_5/X/r10",
+      [
+        [
+          2,
+          11,
+          11
+        ],
+        [
+          2,
+          11,
+          63
+        ],
+        [
+          1,
+          11,
+          33
+        ]
+      ]
+    ]
+  ],
+  "hashes": {
+    "feedback_run.py": "4631f559fb9a82cfdf7581464341de7eeea425e6ad07c320792cf3a45afa0d74",
+    "feedback_policy.py": "1b44ec26921989cd6fe04c729316a68a385f130428a1cb5533677bb86df40bfc",
+    "feedback.cpp": "2bfc030f1cebe2cd5b30f22aaf5e5d6b8857d53420783a380883a27af21643e4",
+    "capacity.cpp": "151cf889da8bc217c53ec918b7d2ad67bbb1b8c025e983e1d4c8e34e56a25699",
+    "ticket.h": "7728110036531b68d5908db62cd3790dca6272a11252fb22e3df17f5300b6094",
+    "feedback.dll": "fb42257ed4d95aea10207dd9666a98ad7eed35d062139ac7571e801ee672e62c",
+    "observations.npz": "c013229156fc636ee691aa253eca93850d612c3cf674c8830763e7669c6cdf92"
+  },
+  "generator": 78311,
+  "units": "microseconds",
+  "source": "10.5281/zenodo.13273331"
+}

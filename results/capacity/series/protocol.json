@@ -1,0 +1,385 @@
+{
+  "jobs": [
+    [
+      "sample_06/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_19/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_10/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_16/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_15/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_07/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_16/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_06/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_18/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_14/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_12/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_08/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_13/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_17/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_05/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_12/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_11/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_15/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_09/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_14/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_16/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_18/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_10/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_19/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_17/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_05/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_18/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_13/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_14/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_11/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_07/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_11/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_18/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_11/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_13/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_09/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_07/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_20/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_15/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_09/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_16/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_07/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_20/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_15/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_05/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_08/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_19/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_19/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_08/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_14/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_06/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_05/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_10/d5_at_q5_5/X/r10",
+      1
+    ],
+    [
+      "sample_17/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_08/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_13/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_10/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_09/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_17/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_12/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_06/d5_at_q5_5/Z/r10",
+      1
+    ],
+    [
+      "sample_12/d5_at_q5_5/X/r10",
+      2
+    ],
+    [
+      "sample_20/d5_at_q5_5/Z/r10",
+      2
+    ],
+    [
+      "sample_20/d5_at_q5_5/X/r10",
+      1
+    ]
+  ],
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "hashes": {
+    "src/compact_sum.h": "b818154ba2c65f1229d5061df8d5389daf6259f5cf91c48da86e560d910c912a",
+    "src/compete.h": "2df6830df8817363eee1393fc68f7585e6c820b8a9893daea9b56709018d1954",
+    "src/layer_profile.h": "c9ad85c191555c42d505584f91034115902f5cc4e43f674e444f3a0a72021105",
+    "src/likelihood.h": "c522add42e355430ed1415def626e5d87adc4af8f90b97f901fa512eacd76027",
+    "src/online.h": "b6c57fa25c50ac71013d494e46423b57b0fd933caeacdc98ee045785c1070f2b",
+    "src/path_table.h": "c12dd2a5622b215c1f0440fce503dc705d9ddb43abc58fceb648cc64922e660b",
+    "src/reachable.h": "49fdc8f01254884e058bcdd159a28080d222256af19055048383d3aabacf6b78",
+    "src/receipt.h": "c6d7c6ca068315dfd53680093688f476e498689a263b423a061f4054c895ee5b",
+    "src/resident_pass.h": "29b89829953df3a8d36532cb8979a47f01e245101396ae893c18245109d05094",
+    "src/resident_region.h": "09b7727c3d9d5c9e3d319314d9b676fcbabd0695c7344e87c93800f2fc73ed8f",
+    "src/ticket.h": "7728110036531b68d5908db62cd3790dca6272a11252fb22e3df17f5300b6094",
+    "src/trellis.h": "9d0dc74140f37941fbbcaaa0376791b0c192343d1bc65af22b328e1260a7b958",
+    "src/width_control.h": "7eea1cdc71fb7ac37ceb9858c382da094dc857a160f07f098fd6f8b0ac554688",
+    "src/window_pass.h": "413cb039bd1c42d0732745817a7d128ff773777733f6b18002f07e408d08b2ac",
+    "src/windows.cpp": "c463611f5eec24306cd423127959609ebf3d0bc07de59a3bf5a538c7899363cd",
+    "src/capacity.cpp": "151cf889da8bc217c53ec918b7d2ad67bbb1b8c025e983e1d4c8e34e56a25699",
+    "src/series_data.py": "d8879afef613bb384d72951e88a819a971abe31b0fd9700727bc37342482aaa3",
+    "src/archive72.py": "3722387e022a6a1f9e8e1f5da2b35246121da90452aec25297dfa606c40b9b3b",
+    "src/harmony.py": "0f7a65703ac5295b9ce0962282789866474267e6364cb3b91c7f50f27699a4e0",
+    "src/candidates.py": "664178ee5df7fe4136713516eb93cd5a5774db50da583b1ba5c93bbb34286499",
+    "src/ticket_run.py": "724c0cfe0f002d38d8d5bd137b14fe23feab775b3824f1c92a3ffc20629c000f",
+    "src/series_run.py": "1975fefcbbfaeb2ba2609f1519875dc31fd0227db2ac0d69164ee5e8222d5581",
+    "src/vendor/capacity.dll": "ba3e90604bb28028e278828778916ea94d4b15f27bb6bb692078e61380f682f5",
+    "data/willow72/set1/shots/sample_05-d5_at_q5_5-X-r10.npz": "4e45b5c7ceb9c4f479482b44aa420b182c4fa9e5fadd5140bbfe62b00fe7da7a",
+    "data/willow72/set1/shots/sample_05-d5_at_q5_5-Z-r10.npz": "a6f4a28e467dd4cb4ba8127276c4c1ecec598bcf75632b016e8fa54d80cd8d12",
+    "data/willow72/set1/shots/sample_06-d5_at_q5_5-X-r10.npz": "8f689951d12e33f60617a86251557810181bd39ddc7b40b526ed7a1d00d50dd7",
+    "data/willow72/set1/shots/sample_06-d5_at_q5_5-Z-r10.npz": "9346f4322da71cec93fabe9c544c6d37b050881b685893cf2a968e70d06e3c1f",
+    "data/willow72/set1/shots/sample_07-d5_at_q5_5-X-r10.npz": "609bfcff9b3f2fb8d142afa4f710baa662411c38a127ccaa7f31c436c973c601",
+    "data/willow72/set1/shots/sample_07-d5_at_q5_5-Z-r10.npz": "3c413ac2c200564f605a37be92d1820cb0b76284f5aca6f6c54159ea0363a0e9",
+    "data/willow72/set1/shots/sample_08-d5_at_q5_5-X-r10.npz": "23019cb76fe2401c94aa27828a4b21330e0f8ffc088ac6f8b5f6dfb2c2141a68",
+    "data/willow72/set1/shots/sample_08-d5_at_q5_5-Z-r10.npz": "d8c577df3e08d17dbe661e5a70099fc0d0fa33380a957f5c35b0de075f2ac598",
+    "data/willow72/set1/shots/sample_09-d5_at_q5_5-X-r10.npz": "33aaf4d66364d6d0b80e2cac3b0405041884dddfac64292f422a4c62a9b0c91b",
+    "data/willow72/set1/shots/sample_09-d5_at_q5_5-Z-r10.npz": "a70cbdb5cae1926bd2d66c51325fbd5b7d667fc6fb7632a5535432ba4c6c7ff7",
+    "data/willow72/set1/shots/sample_10-d5_at_q5_5-X-r10.npz": "e066d7451969adcb9788c65fe2b8ff9bfa496c4c8d9d384a657b538d11d48931",
+    "data/willow72/set1/shots/sample_10-d5_at_q5_5-Z-r10.npz": "ff4596b2de92f4b3a513ceca542da06238aab098254634be47a28e8898a9d52a",
+    "data/willow72/set1/shots/sample_11-d5_at_q5_5-X-r10.npz": "7aca94b566dad3504f84e8d55a98333e2c14adbe231a7d9dfe6667a1fbebea38",
+    "data/willow72/set1/shots/sample_11-d5_at_q5_5-Z-r10.npz": "d37a3c38d5715d18b9cc06db72594e37ac5d90930adf425628160136eb40e4a1",
+    "data/willow72/set1/shots/sample_12-d5_at_q5_5-X-r10.npz": "eea138e41514a17cfd99f66f110c51e89d0b095ea2a343425ab9eb2e7d61cb64",
+    "data/willow72/set1/shots/sample_12-d5_at_q5_5-Z-r10.npz": "3f5c586e9eb19d46a44b75375d67e28cfe448ad2c64b28349cbb6fb5cc0d5848",
+    "data/willow72/set1/shots/sample_13-d5_at_q5_5-X-r10.npz": "3b45b36b9f308ab1ec5e53825cf82109b32bd57199be34edda0aeefc917582cf",
+    "data/willow72/set1/shots/sample_13-d5_at_q5_5-Z-r10.npz": "da484c634b41d2c5fa95d27ab7d71b290c8d925b9ca49bdde3b4ddf8dafcd60f",
+    "data/willow72/set1/shots/sample_14-d5_at_q5_5-X-r10.npz": "4da3b9baca06d1781421ed9abaefcb832e93b047ee9e8c1f092e68aa5040a1b3",
+    "data/willow72/set1/shots/sample_14-d5_at_q5_5-Z-r10.npz": "1bec37a937560cbcbca1a164554e1b0005d2d1a7ae01f166c2c3cd95050c7106",
+    "data/willow72/set1/shots/sample_15-d5_at_q5_5-X-r10.npz": "069ba339f13ae6f761825a47b289576fa6c11ae5e1d37588a0a107d200c41c3b",
+    "data/willow72/set1/shots/sample_15-d5_at_q5_5-Z-r10.npz": "220bd7097a67d85f6bbddc647b7b4e2e13f4400dd9e6467b09ca60fc1deb9c29",
+    "data/willow72/set1/shots/sample_16-d5_at_q5_5-X-r10.npz": "941151b3ef253ab6cbb225b554d42ad702404b2dc7b21ad4643959192746b9ad",
+    "data/willow72/set1/shots/sample_16-d5_at_q5_5-Z-r10.npz": "103723bd747dc5271571cffd7c1d0f5ae07022c7bd09aa741e2d142b309424f2",
+    "data/willow72/set1/shots/sample_17-d5_at_q5_5-X-r10.npz": "8aed41452f957f96bfd65cbfac09f9a6b4af5ae14b93f39a4dcee671d510b917",
+    "data/willow72/set1/shots/sample_17-d5_at_q5_5-Z-r10.npz": "3cdf4f3c77a430573e1e3d9bf0d6e486b34b8078c47a413a69f8a937da7ff50e",
+    "data/willow72/set1/shots/sample_18-d5_at_q5_5-X-r10.npz": "84cf62f99618040fa7fb2f9411d1a25dad80f7a2feab638cb7cc9ee0a47eef8a",
+    "data/willow72/set1/shots/sample_18-d5_at_q5_5-Z-r10.npz": "4945969498c31bdb70f5eb17bb545968da733a38eb33d07531e79800eb28185a",
+    "data/willow72/set1/shots/sample_19-d5_at_q5_5-X-r10.npz": "fb6533ee1e434c8ec104d959fd46617f7c611b3c5ec783521a2604873c3350ab",
+    "data/willow72/set1/shots/sample_19-d5_at_q5_5-Z-r10.npz": "b9b57fbf51d54e50111c7a7d75c3ff93339fb936e8b1be44b67c2268ffd97b50",
+    "data/willow72/set1/shots/sample_20-d5_at_q5_5-X-r10.npz": "192fcbf54de2455de9bc82bf2c64e630406ea0ee52090c230ed240228aa82503",
+    "data/willow72/set1/shots/sample_20-d5_at_q5_5-Z-r10.npz": "2cd59218a2a2ab3723f5deac7791f25c362e99e3bd05febfe7abcce84f27df6a",
+    "data/willow72/set1/shots/sample_00-d5_at_q5_5-X-r10.npz": "45c0b6156ad77c62871f4a8bf8cda04f79719997adec5194c286092eb7eb759e",
+    "data/willow72/set1/shots/sample_00-d5_at_q5_5-Z-r10.npz": "a0785a433c031ce370cd8ece8494e4a324ef5b9b5013d039be465db0fc3f898c"
+  },
+  "policy": {
+    "1": "prefix",
+    "2": "region"
+  },
+  "primary_workers": 2,
+  "reference_us": 63,
+  "band_us": [
+    46,
+    80
+  ],
+  "primary_contrasts": [
+    "prefix",
+    "last",
+    "disagreement",
+    "always",
+    "two_priors",
+    "native"
+  ],
+  "resampling_unit": "acquisition with both bases and both repeat orders",
+  "alternative_cost": "wrong + miss / 2",
+  "source": "10.5281/zenodo.13273331",
+  "period": 11.0,
+  "limits": [
+    11,
+    22,
+    33,
+    46,
+    63,
+    80,
+    110,
+    220,
+    500,
+    1000
+  ],
+  "names": [
+    "native",
+    "prefix",
+    "region",
+    "second_only",
+    "two_priors",
+    "always",
+    "blossom",
+    "support",
+    "unfiltered",
+    "disagreement",
+    "last",
+    "reuse",
+    "reserve",
+    "unconditional_reuse"
+  ],
+  "columns": [
+    "wait",
+    "finish",
+    "worker",
+    "overflow",
+    "status",
+    "first_time",
+    "corr_time",
+    "update_time",
+    "first_bit",
+    "corr_bit",
+    "update_bit"
+  ]
+}

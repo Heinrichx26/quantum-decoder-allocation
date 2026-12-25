@@ -1,0 +1,23 @@
+{
+  "periods": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "budgets": [
+    11,
+    22,
+    63
+  ],
+  "baseline": "current request only",
+  "horizon": 2,
+  "bootstrap_trials": 100,
+  "block_length": 1,
+  "seed": 83405,
+  "calibration": "8d3ea5611878450045a2687295a7b4663f3013e1a48f1966e91fff665c02987b",
+  "implementation": "4fb61c04db7fe4b5293f2fe40c84f843e74236ef114ea21bbd43d8c86cdb9844"
+}

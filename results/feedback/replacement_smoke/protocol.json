@@ -1,0 +1,22 @@
+{
+  "traces": {
+    "link": "928f7e329b140d1ce1955064db820d7c6a7390d3394002b96045f851420c9d1d",
+    "link_confirm": "f8fa37addf347b4a73b943781492d98e0a86aecefd71040e5cc207ba9ef5f63f"
+  },
+  "service": 2.0,
+  "latest_start": 7.9496,
+  "delays": [
+    0,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "repetitions": 100,
+  "pairs_per_block": 2,
+  "scope": "simultaneous over all methods and delays in each window and collection",
+  "analysis": "9c4f11385e52646bc90536e9954f7b7db6aa4f4f98bba22068e8333dd7705de8"
+}

@@ -1,0 +1,82 @@
+dataset,regime,method,reference,unique,requests,failed,baseline,wrong,ref_wrong,miss,ref_miss,net,net_pp,ref_unresolved,decoder_sec,ref_sec,low,high,resampling,source
+willow,local matching,bounded5,native,2380000,2380000,307347,327325,307347,327325,0,0,19978,0.8394117647058823,,,,19361.0,20646.05,contiguous blocks,benchmark/held/intervals.csv
+willow,published predictions,bounded5,harmony,2380000,2380000,307347,314014,307347,314014,0,0,6667,0.2801260504201681,,,,6161.95,7168.025,contiguous blocks,benchmark/held/intervals.csv
+willow,published predictions,bounded5,libra,2380000,2380000,307347,307352,307347,307352,0,0,5,0.0002100840336134454,,,,-458.025,458.0500000000002,contiguous blocks,benchmark/held/intervals.csv
+willow,local matching,bounded17,native,2380000,2380000,304396,327325,304396,327325,0,0,22929,0.9634033613445379,,,,22265.975,23653.025,contiguous blocks,benchmark/held/intervals.csv
+willow,published predictions,bounded17,harmony,2380000,2380000,304396,314014,304396,314014,0,0,9618,0.4041176470588235,,,,9106.875,10134.0,contiguous blocks,benchmark/held/intervals.csv
+willow,published predictions,bounded17,libra,2380000,2380000,304396,307352,304396,307352,0,0,2956,0.1242016806722689,,,,2541.0,3376.025,contiguous blocks,benchmark/held/intervals.csv
+willow,same candidates,bounded5,union5,2380000,2380000,307347,316667,307347,316667,0,0,9320,0.3915966386554622,,,,8829.975,9809.025,contiguous blocks,benchmark/held/support_effect.csv
+willow,same candidates,bounded17,union17,2380000,2380000,304396,310475,304396,310475,0,0,6079,0.2554201680672269,,,,5671.925,6475.025,contiguous blocks,benchmark/held/support_effect.csv
+willow,paired subset with fallback,bounded17,forest,84000,84000,7065,8616,7065,8616,0,0,1551,1.8464285714285715,733.0,,,,,none,benchmark/held/paired_totals.csv
+willow,paired subset with fallback,bounded17,gari,84000,84000,7065,7866,7065,7866,0,0,801,0.9535714285714286,6686.0,,,,,none,benchmark/held/paired_totals.csv
+willow,paired subset with fallback,bounded17,hamld,20656,20656,2419,2812,2419,2812,0,0,393,1.902594887683966,25.0,,,,,none,benchmark/held/paired_totals.csv
+willow,paired subset with fallback,bounded17,lsd,84000,84000,7065,8921,7065,8921,0,0,1856,2.2095238095238097,0.0,,,,,none,benchmark/held/paired_totals.csv
+willow,paired subset with fallback,bounded17,relay,56000,56000,2756,3462,2756,3462,0,0,706,1.2607142857142857,16.0,,,,,none,benchmark/held/paired_totals.csv
+willow,post hoc per configuration,bounded5,matching portfolios,2380000,2380000,307347,311246,307347,311246,0,0,3899,0.1638235294117647,,,,,,none,benchmark/held/ensemble_matched.csv
+willow,post hoc per configuration,bounded17,matching portfolios,2380000,2380000,304396,311246,304396,311246,0,0,6850,0.28781512605042014,,,,,,none,benchmark/held/ensemble_matched.csv
+sycamore,fixed protocol,joint,base,520000,520000,127302,135038,127302,135038,0,0,7736,1.4876923076923076,,,,7329.0,8154.0,contiguous blocks,transfer/held/sycamore_stats.csv
+sycamore,fixed protocol,joint,single,520000,520000,127302,129521,127302,129521,0,0,2219,0.42673076923076925,,,,1912.0,2526.0,contiguous blocks,transfer/held/sycamore_stats.csv
+sycamore,fixed protocol,joint,five,520000,520000,127302,127844,127302,127844,0,0,542,0.10423076923076922,,,,312.975,775.0,contiguous blocks,transfer/held/sycamore_stats.csv
+sycamore,fixed protocol,joint,union,520000,520000,127302,129333,127302,129333,0,0,2031,0.3905769230769231,,,,1769.975,2294.0,contiguous blocks,transfer/held/sycamore_stats.csv
+sycamore,fixed protocol,joint,minimum,520000,520000,127302,128928,127302,128928,0,0,1626,0.3126923076923077,,,,1359.0,1897.0,contiguous blocks,transfer/held/sycamore_stats.csv
+sycamore,fixed protocol,joint,pymatching,520000,520000,127302,149106,127302,149106,0,0,21804,4.193076923076923,,,,21168.0,22444.025,contiguous blocks,transfer/held/sycamore_stats.csv
+sycamore,fixed protocol,joint,correlated_matching,520000,520000,127302,138645,127302,138645,0,0,11343,2.181346153846154,,,,10784.0,11904.0,contiguous blocks,transfer/held/sycamore_stats.csv
+sycamore,fixed protocol,joint,belief_matching,520000,520000,127302,129465,127302,129465,0,0,2163,0.41596153846153844,,,,1725.0,2588.025,contiguous blocks,transfer/held/sycamore_stats.csv
+sycamore,fixed protocol,joint,tensor_network_contraction,520000,520000,127302,126317,127302,126317,0,0,-985,-0.18942307692307692,,,,-1320.0,-650.9750000000004,contiguous blocks,transfer/held/sycamore_stats.csv
+sycamore,fixed protocol,five,union,520000,520000,127844,129333,127844,129333,0,0,1489,0.28634615384615386,,,,1169.0,1814.0,contiguous blocks,transfer/held/sycamore_stats.csv
+willow70,fixed protocol,joint,union,112000,112000,29525,29957,29525,29957,0,0,432,0.38571428571428573,,,,308.0,552.0,contiguous blocks,duration/held/paired.csv
+willow70,fixed protocol,joint,libra,112000,112000,29525,29612,29525,29612,0,0,87,0.07767857142857143,,,,-39.0,216.0,contiguous blocks,duration/held/paired.csv
+willow70,fixed protocol,joint,harmony,112000,112000,29525,30277,29525,30277,0,0,752,0.6714285714285714,,,,593.0,904.0,contiguous blocks,duration/held/paired.csv
+willow70,fixed protocol,joint,five,112000,112000,29525,29752,29525,29752,0,0,227,0.20267857142857143,,,,116.0,334.0,contiguous blocks,duration/held/paired.csv
+willow70,fixed protocol,joint,base,112000,112000,29525,31291,29525,31291,0,0,1766,1.5767857142857142,,,,1550.0,1972.025,contiguous blocks,duration/held/paired.csv
+willow,single-prior check,single17,union17,280000,280000,31398,32048,31398,32048,0,0,650,0.23214285714285715,,,,541.0,763.0,contiguous blocks,transfer/held/willow_stats.csv
+willow,single-prior check,single17,libra,280000,280000,31398,31661,31398,31661,0,0,263,0.09392857142857143,,,,146.97500000000002,379.0,contiguous blocks,transfer/held/willow_stats.csv
+willow,single-prior check,single17,harmony,280000,280000,31398,32409,31398,32409,0,0,1011,0.3610714285714286,,,,858.0,1168.0,contiguous blocks,transfer/held/willow_stats.csv
+willow,single-prior check,single17,base,280000,280000,31398,33806,31398,33806,0,0,2408,0.86,,,,2238.0,2582.0,contiguous blocks,transfer/held/willow_stats.csv
+willow,single-prior check,single17,single5,280000,280000,31398,31783,31398,31783,0,0,385,0.1375,,,,293.0,475.0,contiguous blocks,transfer/held/willow_stats.csv
+willow,single-prior check,dual17,single17,280000,280000,31357,31398,31357,31398,0,0,41,0.014642857142857143,,,,11.0,72.0,contiguous blocks,transfer/held/willow_stats.csv
+willow,single-prior check,dual17,libra,280000,280000,31357,31661,31357,31661,0,0,304,0.10857142857142857,,,,186.0,419.0,contiguous blocks,transfer/held/willow_stats.csv
+willow,single-prior check,single5,union17,280000,280000,31783,32048,31783,32048,0,0,265,0.09464285714285714,,,,135.0,396.0,contiguous blocks,transfer/held/willow_stats.csv
+stim,fixed protocol,joint,matching,160000,160000,2497,5248,2497,5248,0,0,2751,1.719375,,,,2620.0,2879.025,shots within configurations,scaling/held/paired.csv
+stim,fixed protocol,joint,correlated,160000,160000,2497,3371,2497,3371,0,0,874,0.54625,,,,782.0,965.0249999999996,shots within configurations,scaling/held/paired.csv
+stim,fixed protocol,joint,base,160000,160000,2497,3051,2497,3051,0,0,554,0.34625,,,,485.975,624.0,shots within configurations,scaling/held/paired.csv
+stim,fixed protocol,joint,best17,160000,160000,2497,2654,2497,2654,0,0,157,0.098125,,,,97.0,220.0,shots within configurations,scaling/held/paired.csv
+stim,fixed protocol,joint,five,160000,160000,2497,2531,2497,2531,0,0,34,0.02125,,,,-17.0,86.0,shots within configurations,scaling/held/paired.csv
+stim,fixed protocol,joint,union,160000,160000,2497,2577,2497,2577,0,0,80,0.05,,,,47.0,114.0,shots within configurations,scaling/held/paired.csv
+willow,isolated completion,five,layer100,70000,70000,7980,8145,7980,8145,0,0,165,0.2357142857142857,,36.83126559999999,149.64947460000002,79.0,255.0,configuration,service/held/layered_intervals.csv
+willow,isolated completion,five,layer51,70000,70000,7980,8195,7980,8195,0,0,215,0.30714285714285716,,36.83126559999999,87.0368826,119.0,318.0,configuration,service/held/layered_intervals.csv
+willow,isolated completion,five,layer17,70000,70000,7980,8174,7980,8174,0,0,194,0.27714285714285714,,36.83126559999999,43.5759531,91.0,302.0,configuration,service/held/layered_intervals.csv
+willow,isolated completion,five,layer4,70000,70000,7980,8426,7980,8426,0,0,446,0.6371428571428571,,36.83126559999999,26.90729480000001,324.0,580.0,configuration,service/held/layered_intervals.csv
+willow,isolated completion,five,fast,70000,70000,7980,8545,7980,8545,0,0,565,0.8071428571428572,,36.83126559999999,5.061285,433.0,704.0,configuration,service/held/layered_intervals.csv
+willow,isolated completion,full,layer100,70000,70000,7872,8145,7872,8145,0,0,273,0.39,,115.21783940000002,149.64947460000002,174.0,376.0,configuration,service/held/layered_intervals.csv
+willow,isolated completion,full,layer51,70000,70000,7872,8195,7872,8195,0,0,323,0.4614285714285714,,115.21783940000002,87.0368826,220.0,432.0,configuration,service/held/layered_intervals.csv
+willow,isolated completion,full,layer17,70000,70000,7872,8174,7872,8174,0,0,302,0.43142857142857144,,115.21783940000002,43.5759531,187.975,422.0249999999997,configuration,service/held/layered_intervals.csv
+willow,isolated completion,full,layer4,70000,70000,7872,8426,7872,8426,0,0,554,0.7914285714285715,,115.21783940000002,26.90729480000001,407.0,704.0,configuration,service/held/layered_intervals.csv
+willow,isolated completion,full,fast,70000,70000,7872,8545,7872,8545,0,0,673,0.9614285714285714,,115.21783940000002,5.061285,531.0,822.0,configuration,service/held/layered_intervals.csv
+willow,replay,protected,no_load,210000,3360000,387649,388399,384869,384790,2780,3609,750,0.022321428571428572,,880.0527162000003,889.0516129000001,419.0,1147.0,configuration with repeats,service/held/clustered.csv
+willow,replay,protected,plan,210000,3360000,387649,389183,384869,384049,2780,5134,1534,0.045654761904761906,,880.0527162000003,994.4676407,526.0,2668.0499999999997,configuration with repeats,service/held/clustered.csv
+willow,replay,protected,guarded,210000,3360000,387649,395538,384869,393109,2780,2429,7889,0.23479166666666668,,880.0527162000003,555.6145631,6116.975,9711.0,configuration with repeats,service/held/clustered.csv
+willow,replay,protected,slack,210000,3360000,387649,400987,384869,389217,2780,11770,13338,0.3969642857142857,,880.0527162000003,772.9615794999999,11279.925,15461.025,configuration with repeats,service/held/clustered.csv
+willow,replay,protected,no_reserve,210000,3360000,387649,387745,384869,384842,2780,2903,96,0.002857142857142857,,880.0527162000003,880.0549645000002,29.0,183.0,configuration with repeats,service/held/clustered.csv
+willow,replay,protected,no_checkpoint,210000,3360000,387649,388399,384869,384790,2780,3609,750,0.022321428571428572,,880.0527162000003,889.0516129000001,419.0,1147.0,configuration with repeats,service/held/clustered.csv
+willow,replay,protected,static_guard,210000,3360000,387649,389849,384869,387217,2780,2632,2200,0.06547619047619048,,880.0527162000003,779.4298386999999,1672.975,2753.025,configuration with repeats,service/held/clustered.csv
+willow,replay,protected,no_queue,210000,3360000,387649,447606,384869,376818,2780,70788,59957,1.7844345238095238,,880.0527162000003,1115.0671417,53692.875,66615.1,configuration with repeats,service/held/clustered.csv
+willow,wall,interrupt,fast,13500,162000,15139,15888,14765,15888,374,0,749,0.4623456790123457,,54.07503059999996,12.655858799999969,123.0,1446.0249999999996,configuration with repeats,service/held/clustered.csv
+willow,wall,interrupt,pair,13500,162000,15139,24370,14765,13485,374,10885,9231,5.698148148148148,,54.07503059999996,41.91434359999997,5656.975,12747.05,configuration with repeats,service/held/clustered.csv
+willow,wall,interrupt,five,13500,162000,15139,66217,14765,9403,374,56814,51078,31.52962962962963,,54.07503059999996,75.43970069999999,40296.0,60761.0,configuration with repeats,service/held/clustered.csv
+willow,wall,interrupt,slack,13500,162000,15139,15224,14765,14965,374,259,85,0.05246913580246913,,54.07503059999996,47.48959599999997,-131.0,314.0,configuration with repeats,service/held/clustered.csv
+willow,wall,interrupt,guarded,13500,162000,15139,15194,14765,15162,374,32,55,0.033950617283950615,,54.07503059999996,35.736631099999954,-258.0,368.0,configuration with repeats,service/held/clustered.csv
+willow,wall,interrupt,no_load,13500,162000,15139,15347,14765,14734,374,613,208,0.12839506172839507,,54.07503059999996,54.50421499999999,14.0,510.0249999999997,configuration with repeats,service/held/clustered.csv
+willow,wall,interrupt,protected,13500,162000,15139,15189,14765,14784,374,405,50,0.030864197530864196,,54.07503059999996,54.358902899999954,-49.0,135.0,configuration with repeats,service/held/clustered.csv
+willow,control,interrupt_expand,interrupt_union,105000,210000,24406,25085,24323,25077,83,8,679,0.3233333333333333,,42.99524630000003,35.66887500000001,430.0,928.0249999999996,configuration with repeats,service/held/clustered.csv
+willow,control,guarded_expand,guarded_union,105000,210000,25024,25442,24989,25428,35,14,418,0.19904761904761906,,26.98679590000001,20.813217799999983,246.0,601.0,configuration with repeats,service/held/clustered.csv
+willow,control,interrupt_expand,guarded_expand,105000,210000,24406,25024,24323,24989,83,35,618,0.29428571428571426,,42.99524630000003,26.98679590000001,449.0,788.0,configuration with repeats,service/held/clustered.csv
+willow,control,interrupt_union,guarded_union,105000,210000,25085,25442,25077,25428,8,14,357,0.17,,35.66887500000001,20.813217799999983,254.0,465.0,configuration with repeats,service/held/clustered.csv
+willow,deadline at producer,five,fast,70000,70000,8162,8530,8105,8529,57,1,368,0.5257142857142857,,24.766366699999995,3.052138699999991,246.0,492.0,configuration,service/held/contest_stats.csv
+willow,deadline at producer,five,layer4,70000,70000,8162,8454,8105,8426,57,28,292,0.41714285714285715,,24.766366699999995,17.8671343,170.0,417.0,configuration,service/held/contest_stats.csv
+willow,deadline at producer,five,layer17,70000,70000,8162,8336,8105,8318,57,18,174,0.24857142857142858,,24.766366699999995,23.40296050000001,71.0,274.02499999999964,configuration,service/held/contest_stats.csv
+willow,deadline at producer,five,layer100,70000,70000,8162,8381,8105,8308,57,73,219,0.31285714285714283,,24.766366699999995,23.448605299999997,117.0,324.0,configuration,service/held/contest_stats.csv
+willow,deadline at receiver,five,fast,70000,140000,16003,17090,15976,17090,27,0,1087,0.7764285714285715,,40.509257800000015,4.813279000000001,823.0,1366.0,configuration with repeats,service/held/receipt_stats.csv
+willow,deadline at receiver,five,layer4,70000,140000,16003,16865,15976,16854,27,11,862,0.6157142857142858,,40.509257800000015,26.6324567,617.0,1126.0,configuration with repeats,service/held/receipt_stats.csv
+willow,deadline at receiver,five,layer17,70000,140000,16003,16398,15976,16361,27,37,395,0.28214285714285714,,40.509257800000015,47.0913709,189.0,609.0249999999978,configuration with repeats,service/held/receipt_stats.csv
+willow,deadline at receiver,five,layer100,70000,140000,16003,16447,15976,16399,27,48,444,0.3171428571428571,,40.509257800000015,63.35500209999999,235.0,665.0249999999978,configuration with repeats,service/held/receipt_stats.csv

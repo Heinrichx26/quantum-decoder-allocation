@@ -1,0 +1,7 @@
+{
+  "protocol.json": "f73a8fc9aa677a9fe52ace0ec98661af9b64226b3121fb83b8f56ba0930e8a0f",
+  "outcomes.csv": "c4eaf0e606ab3a8afa028e5b5fe0b4e42eac49859653bef575c87f35e5e39377",
+  "contrasts.csv": "9af759fcc8507970f17c1e485724b0752001b9a121a0eef4b0b293fecd15b5ad",
+  "aggregate.csv": "2627b25ad6a58a93f3485f2de167da17703a63b67d990cfe4da7f2502c748f22",
+  "feedback_weighted_stats.py": "7ff5ad31def05e2cc424bc203bec6e54405e6d53d17b1c32b0553190904a4269"
+}

@@ -1,0 +1,236 @@
+{
+  "ordered": [
+    [
+      "d3_at_q4_5/X/r10",
+      2
+    ],
+    [
+      "d3_at_q6_7/X/r10",
+      2
+    ],
+    [
+      "d3_at_q10_7/Z/r10",
+      2
+    ],
+    [
+      "d5_at_q4_7/X/r10",
+      4
+    ],
+    [
+      "d5_at_q6_5/Z/r10",
+      4
+    ],
+    [
+      "d3_at_q2_7/Z/r10",
+      2
+    ],
+    [
+      "d3_at_q6_7/Z/r10",
+      2
+    ],
+    [
+      "d5_at_q6_9/Z/r10",
+      4
+    ],
+    [
+      "d5_at_q8_7/Z/r10",
+      4
+    ],
+    [
+      "d3_at_q4_9/Z/r10",
+      2
+    ],
+    [
+      "d5_at_q6_5/X/r10",
+      4
+    ],
+    [
+      "d3_at_q6_11/X/r10",
+      2
+    ],
+    [
+      "d3_at_q8_9/X/r10",
+      2
+    ],
+    [
+      "d3_at_q10_7/X/r10",
+      2
+    ],
+    [
+      "d5_at_q4_7/Z/r10",
+      4
+    ],
+    [
+      "d3_at_q8_5/X/r10",
+      2
+    ],
+    [
+      "d3_at_q2_7/X/r10",
+      2
+    ],
+    [
+      "d3_at_q8_9/Z/r10",
+      2
+    ],
+    [
+      "d7_at_q6_7/Z/r10",
+      8
+    ],
+    [
+      "d3_at_q6_11/Z/r10",
+      2
+    ],
+    [
+      "d3_at_q4_9/X/r10",
+      2
+    ],
+    [
+      "d3_at_q4_5/Z/r10",
+      2
+    ],
+    [
+      "d7_at_q6_7/X/r10",
+      8
+    ],
+    [
+      "d3_at_q6_3/X/r10",
+      2
+    ],
+    [
+      "d5_at_q6_9/X/r10",
+      4
+    ],
+    [
+      "d3_at_q6_3/Z/r10",
+      2
+    ],
+    [
+      "d5_at_q8_7/X/r10",
+      4
+    ],
+    [
+      "d3_at_q8_5/Z/r10",
+      2
+    ]
+  ],
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "period": 11.0,
+  "deadlines": [
+    11,
+    22,
+    33,
+    46,
+    63,
+    80,
+    110,
+    220,
+    500,
+    1000
+  ],
+  "hashes": {
+    "src/compact_sum.h": "b818154ba2c65f1229d5061df8d5389daf6259f5cf91c48da86e560d910c912a",
+    "src/compete.h": "2df6830df8817363eee1393fc68f7585e6c820b8a9893daea9b56709018d1954",
+    "src/layer_profile.h": "c9ad85c191555c42d505584f91034115902f5cc4e43f674e444f3a0a72021105",
+    "src/likelihood.h": "c522add42e355430ed1415def626e5d87adc4af8f90b97f901fa512eacd76027",
+    "src/online.h": "b6c57fa25c50ac71013d494e46423b57b0fd933caeacdc98ee045785c1070f2b",
+    "src/path_table.h": "c12dd2a5622b215c1f0440fce503dc705d9ddb43abc58fceb648cc64922e660b",
+    "src/reachable.h": "49fdc8f01254884e058bcdd159a28080d222256af19055048383d3aabacf6b78",
+    "src/receipt.h": "c6d7c6ca068315dfd53680093688f476e498689a263b423a061f4054c895ee5b",
+    "src/resident_pass.h": "29b89829953df3a8d36532cb8979a47f01e245101396ae893c18245109d05094",
+    "src/resident_region.h": "09b7727c3d9d5c9e3d319314d9b676fcbabd0695c7344e87c93800f2fc73ed8f",
+    "src/ticket.h": "7728110036531b68d5908db62cd3790dca6272a11252fb22e3df17f5300b6094",
+    "src/trellis.h": "9d0dc74140f37941fbbcaaa0376791b0c192343d1bc65af22b328e1260a7b958",
+    "src/width_control.h": "7eea1cdc71fb7ac37ceb9858c382da094dc857a160f07f098fd6f8b0ac554688",
+    "src/window_pass.h": "413cb039bd1c42d0732745817a7d128ff773777733f6b18002f07e408d08b2ac",
+    "src/windows.cpp": "c463611f5eec24306cd423127959609ebf3d0bc07de59a3bf5a538c7899363cd",
+    "src/vendor/windows.dll": "5876234f3d89ac36fceb899329caad0848dbac87401a29d946027b397c642439",
+    "src/ticket_run.py": "724c0cfe0f002d38d8d5bd137b14fe23feab775b3824f1c92a3ffc20629c000f",
+    "data/willow/detectors/d3_at_q10_7-X-r10.npz": "d31f3f46645bd8f187b72a0ac1de8f0f82d99dd8c2e90451c27c63defd275bda",
+    "data/willow/votes/d3_at_q10_7-X-r10.npz": "d1cd6b030a66f10aac4140012e193c294ab0fccf150eae9fed40ae27c38d4c99",
+    "data/willow/detectors/d3_at_q10_7-Z-r10.npz": "946b92dd47f3c0eb8a84691bc6c9b8ee58765e52d4fc350a4370b9a4a72e9094",
+    "data/willow/votes/d3_at_q10_7-Z-r10.npz": "d51691320ccf8511c9e70b665c41ffe688afc790010f7f73c4a38a31d163fc9a",
+    "data/willow/detectors/d3_at_q2_7-X-r10.npz": "d865c3cbf9a0a384d5420a9f0c7acd5cb86f7b83dc412142fd1cc6d1729a20ed",
+    "data/willow/votes/d3_at_q2_7-X-r10.npz": "0ae34bea2d5805e8a0842ae5069576e93e9daa1704c67ac728984054d316d991",
+    "data/willow/detectors/d3_at_q2_7-Z-r10.npz": "cd757b89152396c94a7c441a8d5db92c5da014303757aa082f726cfcc428dcf6",
+    "data/willow/votes/d3_at_q2_7-Z-r10.npz": "64e81874ef0287acf8fe9b72a08d611a8102a9b7a7b93a53b782d6a177ae2e11",
+    "data/willow/detectors/d3_at_q4_5-X-r10.npz": "7de871909006055b68303e3c20a74ddb4611e5b06a9a050a13dff91a8232bb96",
+    "data/willow/votes/d3_at_q4_5-X-r10.npz": "6e1d121b42b80938f208843f5b7558437f0218b6ceb4464c24cb0238011b06c1",
+    "data/willow/detectors/d3_at_q4_5-Z-r10.npz": "46790de42641038ede38bf83f96722a99a6f51bd179e2db592cb1da5fbfb1e1a",
+    "data/willow/votes/d3_at_q4_5-Z-r10.npz": "449abcd7ea758ef9bf8d8f6221995dd02f22d38eca8b2a9a3da940260e30de20",
+    "data/willow/detectors/d3_at_q4_9-X-r10.npz": "45a0dad519b7066e80338f8f33395bd3e3b9c881fa133d253fa4bf2d5de7baf5",
+    "data/willow/votes/d3_at_q4_9-X-r10.npz": "9bcd65eeeaf4434c34c028cbd53fbff8eff01ceb8f6322d1bd07ce40126a0e1b",
+    "data/willow/detectors/d3_at_q4_9-Z-r10.npz": "fe181f6001a1b7fb3e0fe0aac0d2efe5aae572747c93da5d62ce206ef1728e4a",
+    "data/willow/votes/d3_at_q4_9-Z-r10.npz": "2bc371022fd7029ea70ee99705120b944a89a84e714bdf5c15fe63b3b1cb6f97",
+    "data/willow/detectors/d3_at_q6_11-X-r10.npz": "bc9599bb04f69df67b7ce1c585b6a507f021150135e8e2ca2cc72a68052d2848",
+    "data/willow/votes/d3_at_q6_11-X-r10.npz": "6f1d78f7f765da9af0d061afb4aa1c2ef22146451dd26aac1246f1b710c0c398",
+    "data/willow/detectors/d3_at_q6_11-Z-r10.npz": "f6bf3533614d8d8eab1d05147a11aa88ae60731798f59f49dadf9c503f78d481",
+    "data/willow/votes/d3_at_q6_11-Z-r10.npz": "8fd4071ad587dd6aaf6a022391c93aa735c62f3356a5bdf42b24d0b8bc25a3c7",
+    "data/willow/detectors/d3_at_q6_3-X-r10.npz": "5e90460a718cb7544b31f67f10bff5d102a088d1ea1829b2f33f8eb1ca36df5c",
+    "data/willow/votes/d3_at_q6_3-X-r10.npz": "6bc67f622f56dd35e82383effe7c5e2c40a5a2c7d4e8e107fea020c3a2e910af",
+    "data/willow/detectors/d3_at_q6_3-Z-r10.npz": "b11c358d317760baeb44633f62632a486456eab328f4f9d025cd49281729730a",
+    "data/willow/votes/d3_at_q6_3-Z-r10.npz": "56401e83c331b5bbb591470eb50c44e45fbe5e405507723b955111353d008040",
+    "data/willow/detectors/d3_at_q6_7-X-r10.npz": "c6b52209b594954247182fbd4938737ffba4f200251d78a9a06fff7172243bce",
+    "data/willow/votes/d3_at_q6_7-X-r10.npz": "ff364730bdd4cbe9c8a59c7e0b66444ab9ccb346cbd5fc77d208a72096a75239",
+    "data/willow/detectors/d3_at_q6_7-Z-r10.npz": "ffb7a1e6c2d910d026f802ab18b7f19db2f2e61ae463f6732615e46acb3e5c0e",
+    "data/willow/votes/d3_at_q6_7-Z-r10.npz": "d58249f0018fe0bed650d5762a409eed622cc78828ad343991bb8fd3c181695e",
+    "data/willow/detectors/d3_at_q8_5-X-r10.npz": "77b82f41dd6a9174ebaba5138221979ef6a9d406b55c4c887f1b6f7be52028f4",
+    "data/willow/votes/d3_at_q8_5-X-r10.npz": "6037388652f521a05a28736a9d3af1aeb9f5048e7fd97734d4ac90773b332c8a",
+    "data/willow/detectors/d3_at_q8_5-Z-r10.npz": "dfcf9c2ad6020ff4f266f89dd13048f2f35e8a3732b03195f26fe28da4572b4f",
+    "data/willow/votes/d3_at_q8_5-Z-r10.npz": "302ad4455c88c67d14186a5f20884f17e50416c1409804a17900d14eae0ee539",
+    "data/willow/detectors/d3_at_q8_9-X-r10.npz": "079577ae2377cc487b9777bd3f0983c658301eb71a86b44a53eefc3f4f2220fa",
+    "data/willow/votes/d3_at_q8_9-X-r10.npz": "ed03326efc8d176c343a9be5aee378c1daa606ce0609bba48d26817c1a549bcf",
+    "data/willow/detectors/d3_at_q8_9-Z-r10.npz": "fd247b8c32dab10142809cc02d58c4c14b6b1eb7b754cec36ce1c29fbfa19492",
+    "data/willow/votes/d3_at_q8_9-Z-r10.npz": "57db480f47d5eb729d50136b6b5154e86d7530ecd628dfa5ae20a5b9b7760537",
+    "data/willow/detectors/d5_at_q4_7-X-r10.npz": "ebe31cbdaaf845614549639bc69ab7f8f0715462c7af9e772baf69fd6a983d64",
+    "data/willow/votes/d5_at_q4_7-X-r10.npz": "f34a4373a7112dcc64d1e5c3f9246e437cd397fe51aceadabfe39bc3ca5cb5cd",
+    "data/willow/detectors/d5_at_q4_7-Z-r10.npz": "9edc4c8c34dacd697afcc22fa68151087c5f61f1e29c264b415c6586e18e5103",
+    "data/willow/votes/d5_at_q4_7-Z-r10.npz": "34ff560f9306ab77747114e8467576b0e7d8930f07bd5336e0605084babfc033",
+    "data/willow/detectors/d5_at_q6_5-X-r10.npz": "0ea7773c30851fc0fff0f92ec82ddf97f385fa7873444761f9a254838ee33f55",
+    "data/willow/votes/d5_at_q6_5-X-r10.npz": "ea89c27a7782daba1cbd65d7f90d6a42362180d1bc588f33238b76390a131f7f",
+    "data/willow/detectors/d5_at_q6_5-Z-r10.npz": "57c31a81a9843372e50d4beab7660e8d45f8e90dc30479429cddbd61c53f1eea",
+    "data/willow/votes/d5_at_q6_5-Z-r10.npz": "b1b9ea27c0a9bd2ddccaae1934659c120597c617868aef30fb5b6736c7560abe",
+    "data/willow/detectors/d5_at_q6_9-X-r10.npz": "750687caf4fb8e311d3a3d89a3d1adcc9d5b39468de8a78f43a620e43dd47579",
+    "data/willow/votes/d5_at_q6_9-X-r10.npz": "74ce6e6d58931979faaa77db23dc9ada2908efea454f6a172de9e99d7925bbb4",
+    "data/willow/detectors/d5_at_q6_9-Z-r10.npz": "c2f71b0e7c6ad76b898f0ababc64c98e49c169219ce05adbc6510ac06b982f8c",
+    "data/willow/votes/d5_at_q6_9-Z-r10.npz": "3d0407011404a580c273077a2ab1d9b2f24b2b039f60cecd3e31b2ba251d5558",
+    "data/willow/detectors/d5_at_q8_7-X-r10.npz": "e583f30d2366db5965192823b35abb83c024bb79a77bcf46b5e4234b75c94e79",
+    "data/willow/votes/d5_at_q8_7-X-r10.npz": "8bf6949f22ee0e316b7b71509d181fc992541d3997915f9703c825f927ae9555",
+    "data/willow/detectors/d5_at_q8_7-Z-r10.npz": "942d838b6c70c6b27decd79d112f24e8012cedb3e301948f7ac79f7c51686dec",
+    "data/willow/votes/d5_at_q8_7-Z-r10.npz": "650dc3d5ab23b65949602f260e2fed7b6e547bc9a6330cca12ebd1fd354dd737",
+    "data/willow/detectors/d7_at_q6_7-X-r10.npz": "6d2271b1fd3571c8cfa64c60a3b2f27e6517858d980d6bc886dbddb7d9ac970d",
+    "data/willow/votes/d7_at_q6_7-X-r10.npz": "4d9a7eba61f9959b7ffda26cc01808cacca465dfc04ca9733c22f56d2df1a9d0",
+    "data/willow/detectors/d7_at_q6_7-Z-r10.npz": "bd0f15e6d7843a6b6a720e4a8ac9e3f98bc874196538ff0fe226f2e42a7abc7b",
+    "data/willow/votes/d7_at_q6_7-Z-r10.npz": "950cb313169bf35dee8bfbedb5bb1b672ebea973df8656d08d2a5f53b9e6ec94"
+  },
+  "method": [
+    "native",
+    "prefix",
+    "region",
+    "second_only",
+    "two_priors",
+    "always",
+    "blossom",
+    "support",
+    "unfiltered"
+  ],
+  "columns": [
+    "wait",
+    "finish",
+    "worker",
+    "overflow",
+    "status",
+    "first_send",
+    "corr_send",
+    "update_send",
+    "spare",
+    "first_receipt",
+    "corr_receipt",
+    "update_receipt",
+    "first_bit",
+    "corr_bit",
+    "update_bit",
+    "spare"
+  ]
+}

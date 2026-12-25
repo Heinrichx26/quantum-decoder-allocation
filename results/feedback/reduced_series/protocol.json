@@ -1,0 +1,21 @@
+{
+  "jobs": [
+    "d7_at_q6_7/X/r10",
+    "d7_at_q6_7/Z/r10"
+  ],
+  "hashes": {
+    "feedback_reduced.py": "e5166bf6ca83d68a1952f3b4b758b835e220d0866f808fa3fda0490d798f9546",
+    "feedback_reduced.dll": "e15715b418e58fa483038011f660bb04e8c2051163b7963a6e22c3e5dc88e1a7",
+    "feedback_reduced.cpp": "99f39053553b8a896bd2b8539197b0e89e708d474537906c47e8b5962de3e8ce",
+    "feedback_reduce.h": "7228af2b2f1d2f8339ab483cf237fabcc182f530b4dcf15d7b27d32ef62ac1ec",
+    "feedback_walk.h": "14c21f95d71d860976d12c4fa9de047ef34f059c679d04ca54c6240dfda4e804",
+    "feedback_refinement.h": "fa78ddcded1636414baf264812a24395ba95a8c600615c4f1824d9d5e3bcb922"
+  },
+  "period": 11,
+  "methods": {
+    "3": "queue",
+    "33": "adaptive",
+    "40": "reduced",
+    "43": "review"
+  }
+}

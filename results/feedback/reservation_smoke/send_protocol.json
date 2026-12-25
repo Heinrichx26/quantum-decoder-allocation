@@ -1,0 +1,15 @@
+{
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "period": 11.0,
+  "binary_sha256": "dc43f535f5c531522c58ceda2178c65010727def699f7c116b56316e2e222427",
+  "shots": [
+    10001,
+    11000
+  ],
+  "workers": 2,
+  "order": [
+    "sample_00/d5_at_q5_5/X/r10",
+    "sample_00/d5_at_q5_5/Z/r10"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "training_collection": 1,
+  "transfer_collection": 2,
+  "training_method": "weighted",
+  "quantile": 0.01,
+  "training_frames": 500,
+  "eligible": 479,
+  "complete": 476,
+  "spacing": 2.3165333,
+  "allowance": 3.0504,
+  "seed": 83405,
+  "replications": 100,
+  "block_pairs": 2,
+  "first_hash": "928f7e329b140d1ce1955064db820d7c6a7390d3394002b96045f851420c9d1d",
+  "second_hash": "f8fa37addf347b4a73b943781492d98e0a86aecefd71040e5cc207ba9ef5f63f",
+  "code": "66db51326dd951ee1948f5bc3b5529f3491ec455eb5a6684bb42a7e386e67793"
+}
